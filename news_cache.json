@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 12:52",
+  "updated_at": "2026-12-06 22:37",
   "items": [
     {
       "category": "商业",
@@ -36,17 +36,6 @@
     },
     {
       "category": "中国",
-      "source": "中华人民共和国最高人民法院",
-      "title": "最高人民法院发布破产审判领域典型案例 - 中华人民共和国最高人民法院",
-      "summary": "最高人民法院发布破产审判领域典型案例 中华人民共和国最高人民法院",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZeENWX2ZVZVpGdG84cTRiUE9na3MtU2hzUm83YmZKV1RtUnY2ZWwtQW1VeFdnUmdpQTF0THJVXzRPM2tOZGZ0OUd5SjJpWTFTWm81UFFnOGpLM1dKdGFWUi1R?oc=5",
-      "access": "mainland",
-      "timestamp": 1796213290.0,
-      "official": false,
-      "time": "12-02"
-    },
-    {
-      "category": "中国",
       "source": "北京市人民政府门户网站",
       "title": "E-Bot Day 2026人形机器人开发者大会暨具身智能嘉年华在北京亦庄举办 北京亦庄发布具身智能国际开源社区建设计划 - 北京市人民政府门户网站",
       "summary": "E-Bot Day 2026人形机器人开发者大会暨具身智能嘉年华在北京亦庄举办 北京亦庄发布具身智能国际开源社区建设计划 北京市人民政府门户网站",
@@ -55,6 +44,17 @@
       "timestamp": 1796109000.0,
       "official": false,
       "time": "12-01"
+    },
+    {
+      "category": "AI",
+      "source": "36氪·科技文章",
+      "title": "一行代码的远方：开源鸿蒙的产业长跑",
+      "summary": "一行代码，能够抵达多远的地方？ 在深圳，它走进了一座守护近70万居民用水安全的智慧水厂，也来到了养老院长者的床边。从巡检机器狗与水厂设备的协同，到血压测量数据的自动同步，开源鸿蒙正在改变着许多过去很少让人联想到操作系统的场景。 12月5日，央视2026鸿蒙星光盛典在深圳举办。盛典先导片《在一起·向未来》将这段历程具象为一场马拉松：一名年轻程序员敲下一行代码，从方寸屏幕奔向广袤天地，越来越多的产业同行者加入其中。 先导片以马拉松为线索，串起从一行代码到千行百业的旅程。 六年多前，开源鸿蒙还只是一个刚刚起步的开源项目。如今，它的技术已经深入中国实体经济的诸多领域。 一套操作系统的成长，最终要由它所",
+      "link": "https://36kr.com/p/4100583478133765?f=rss",
+      "access": "mainland",
+      "timestamp": 1796564400.0,
+      "official": true,
+      "time": "12-06"
     },
     {
       "category": "商业",
@@ -181,21 +181,10 @@
       "category": "AI",
       "source": "36氪·科技文章",
       "title": "AI破局人岗错配痛点，元缘启动天使轮融资",
-      "summary": "AI驱动的人岗精准匹配决策平台「元缘」正启动天使轮融资，资金将主要用于产品研发、垂直场景模型迭代与早期市场拓展。元缘于2026年8月正式启动，立足杭州并面向全国，重点切入中小技术型企业，试图通过双Agent智能决策系统，将企业招聘从传统的“关键词搜索与简历海选”，推向基于岗位真实任务与候选人行为证据的精准判断。目前，��缘已完成B端核心系统搭建并在多家技术类企业展开内测，C端产品处于开发阶段。 跳出“关键词撮合”，瞄准中小技术型企业的错配痛点 招聘行业长期存在一个结构性悖论：企业投入了大量渠道预算，却依然难找对人。这一问题在中小技术型企业中尤为突出。这类企业员工规模多在50至500人之间，研发",
+      "summary": "AI驱动的人岗精准匹配决策平台「元缘」正启动天使轮融资，资金将主要用于产品研发、垂直场景模型迭代与早期市场拓展。元缘于2026年8月正式启动，立足杭州并面向全国，重点切入中小技术型企业，试图通过双Agent智能决策系统，将企业招聘从传统的“关键词搜索与简历海选”，推向基于岗位真实任务与候选人行为证据的精准判断。目前，元缘已完成B端核心系统搭建并在多家技术类企业展开内测，C端产品处于开发阶段。 跳出“关键词撮合”，瞄准中小技术型企业的错配痛点 招聘行业长期存在一个结构性悖论：企业投入了大量渠道预算，却依然难找对人。这一问题在中小技术型企业中尤为突出。这类企业员工规模多在50��500人之间，研发",
       "link": "https://36kr.com/p/4095868280455938?f=rss",
       "access": "mainland",
       "timestamp": 1796541339.0,
-      "official": true,
-      "time": "12-06"
-    },
-    {
-      "category": "AI",
-      "source": "36氪·科技文章",
-      "title": "用AI陪伴孵原创IP，Airi想做“IP界的VC”",
-      "summary": "AI原生IP孵化器Airi面向独立原创角色创作者与AI陪伴用户，试图用AI陪伴作为原创角色的“试验田”：角色上线现有陪伴社群后，平台通过30天真实互动筛选出具备商业潜力的原创IP，再通过签约加码与周边、授权共同变现。目前，项目已完成首个测试角色的社群实测与内部技术评测，正在寻求139万美元（约合人民币1000万元）种子轮融资。 把两门各有短板的生意拼成闭环：低毛利陪伴筛IP，高毛利IP赚钱 在Airi看来，AI陪伴和原创IP孵化各自都卡在一道过不去的坎上，而两者的痛点恰好互补。 一方面，纯AI聊天陪伴的商业天花板已经很清晰。尽管需求端在快速增长——据Appfigures统计，截至2025年7月",
-      "link": "https://36kr.com/p/4098101310784521?f=rss",
-      "access": "mainland",
-      "timestamp": 1796541184.0,
       "official": true,
       "time": "12-06"
     },
@@ -225,7 +214,7 @@
       "category": "商业",
       "source": "36氪·商业科技",
       "title": "清华系具身智能公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
-      "summary": "作者｜黄楠 编辑｜��斯来 硬氪获悉，具身智能公司「鹿明机器人」近日完成数亿元A+轮融资，本轮由中泰资本、锡洲国际、柯力传感、盛堃投资、雄安未来产业基金等投资方联合投资。资金将主要用于机器人技能生产系统研发、机器人本体量产与新产品开发，以及高价值产业场景的规模化拓展。 从本轮投资方结构来看，当中涵盖了金融机构、产业资本以及“国家队”基金等不同类型机构。除资金支持外，这些机构在产业资源、资本市场专业能力、供应链和技术协同等方面的积累，有望为鹿明后续的产品落地与场景拓展提供协同空间，以及在未来为公司走向资本市场做提前筹备。 鹿明机器人成立于2024年，公司瞄准真实产业场景中的作业任务，搭建起覆盖数",
+      "summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，具身智能公司「鹿明机器人」近日完成数亿元A+轮融资，本轮由中泰资本、锡洲国际、柯力传感、盛堃投资、雄安未来产业基金等投资方联合投资。资金将主要用于机器人技能生产系统研发、机器人本体量产与新产品开发，以及高价值产业场景的规模化拓展。 从本轮投资方结构来看，当中涵盖了金融机构、产业资本以及“国家队”基金等不同类型机构。除资金支持外，这些机构在产业资源、资本市场专业能力、供应链和技术协同等方面的积累，有望为鹿明后续的产品落地与场景拓展提供协同空间，以及在未来为公司走向资本市场做提前筹备。 鹿明机器人成立于2024年，公司瞄准真实产业场景中的作业任务，搭建起覆盖数据",
       "link": "https://36kr.com/p/4097714827166729?f=rss",
       "access": "mainland",
       "timestamp": 1796518800.0,
@@ -521,6 +510,17 @@
     {
       "category": "中国",
       "source": "北京市人民政府门户网站",
+      "title": "北京市经济和信息化局 北京市发展和改革委员会关于印发《北京市绿色低碳产业发展实施方案（2026—2030年）》的通知 - 北京市人民政府门户网站",
+      "summary": "北京市经济和信息化局 北京市发展和改革委员会关于印发《北京市绿色低碳产业发展实施方案（2026—2030年）》的通知 北京市人民政府门户网站",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ0ZHVkZqMzVaZHdiQ196RFB3Q3JBVVZjVTlFUVQtOHY5Tk9XR1ZObUhXbEJpNldoZUJpaDNnaEJyZlE0VU94MFBpZmZBSFh4QldzR3ZBeWJUWGdON1R1aVZxa0Fya0dQN3A4MF9XLVI4MG9MRWh2Rks0SGxhOXdoMXV4Zw?oc=5",
+      "access": "mainland",
+      "timestamp": 1796206546.0,
+      "official": false,
+      "time": "12-02"
+    },
+    {
+      "category": "中国",
+      "source": "北京市人民政府门户网站",
       "title": "WISE2026商业之王大会在经济技术开发区举办“智慧大脑”共探AI生产力新未来_部门动态_首都之窗 - 北京市人民政府门户网站",
       "summary": "WISE2026商业之王大会在经济技术开发区举办“智慧大脑”共探AI生产力新未来_部门动态_首都之窗 北京市人民政府门户网站",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xSFlLQ1B2ZURlWVRzeWhMdHRCNUl6R3JOVlNMWERUTDVtUTNHeGtDU0h1d0YzbGh6WExBTjJDZXJiSndJd0FmRzJHN1kweVBvZmk5ZlcwMkNlRVlYaVoxRjh0WEJnQ0RsRm5MUFpLX0pESVha?oc=5",
@@ -528,17 +528,6 @@
       "timestamp": 1796108460.0,
       "official": false,
       "time": "12-01"
-    },
-    {
-      "category": "中国",
-      "source": "北京市人民政府门户网站",
-      "title": "习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地 - 北京市人民政府门户网站",
-      "summary": "习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地 北京市人民政府门户网站",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pVjZyRkpDNS1yVW41bFNqNlA4dnFYMVdYQXVoZVFzZEJpZVZkWFJ4cC0wZU91UGhtU0w1Sk55V0xSY0hoY2w5TXdKUkZua0xMRDZLRlk1OHZSSzA5LUs5WmlvM0M1NE5XNzJQVkwyY3BRTm1GQkE?oc=5",
-      "access": "mainland",
-      "timestamp": 1796031300.0,
-      "official": false,
-      "time": "11-30"
     },
     {
       "category": "中国",
@@ -561,6 +550,17 @@
       "timestamp": 1788332400.0,
       "official": false,
       "time": "09-02"
+    },
+    {
+      "category": "中国",
+      "source": "app.www.gov.cn",
+      "title": "商务部关于印发《深化国家级经济技术开发区改革创新以高水平开放引领高质量发展工作方案》的通知 - app.www.gov.cn",
+      "summary": "商务部关于印发《深化国家级经济技术开发区改革创新以高水平开放引领高质量发展工作方案》的通知 app.www.gov.cn",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wNnZiQ3BmZDdDNWg0QTBmcHZJbG9iamY4UlNGSjZubG50MlkxcWhaa094cHJ5N1NwRVhVMXQ4RGhud2RVTlNnYUpIXzRzMEFwYXo5ZjZzMFE1QXRRR0NCaF9PVERnTkpnc0s5ZGlrRzRZZw?oc=5",
+      "access": "mainland",
+      "timestamp": 1748070000.0,
+      "official": false,
+      "time": "05-24"
     }
   ],
   "source_count": 14
