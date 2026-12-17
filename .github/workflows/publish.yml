@@ -3,7 +3,7 @@ name: Update and publish Morning Alpha
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 */4 * * *"
+    - cron: "17 */4 * * *"
   push:
     branches: [main]
 
@@ -40,15 +40,20 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add news_cache.json
           git diff --cached --quiet || git commit -m "chore: update news cache"
-          git push || true
+          git push
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      - name: Prepare public files
+        run: |
+          mkdir _site
+          cp index.html news_cache.json .nojekyll _site/
+
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
         with:
-          path: "."
+          path: "_site"
 
       - name: Deploy to GitHub Pages
         id: deployment
