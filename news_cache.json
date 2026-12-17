@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17 21:12",
-  "updated_epoch": 1797513162,
+  "updated_at": "2026-12-17 21:15",
+  "updated_epoch": 1797513349,
   "items": [
     {
       "category": "商业",
@@ -82,7 +82,7 @@
     {
       "category": "商业",
       "source": "36氪·科技文章",
-      "title": "浙江温州冲出一家IPO，父子合计持股83%，面临大族激光、华工科��的竞争",
+      "title": "浙江温州冲出一家IPO，父子合计持股83%，面临大族激光、华工科技的竞争",
       "summary": "激光切割被称为金属加工里的“无接触刀具”，从工程机械的厚钢板到汽车车身的薄板件，下料、打孔、切坡口这些工序都离不开它。目前行业内头部公司包括大族激光、华工科技等，另外森峰激光也于2026年11月6日成功登陆了北交所。 近期，一家来自浙江温州的激光切割设备公司冲刺北交所IPO有了新进展。 格隆汇获悉，浙江嘉泰激光科技股份有限公司（简称“嘉泰激光”）于2026年6月22日获北交所受理，7月13日进入问询，9月30日因财务报告到期补充审计中止审核，12月14日披露首轮问询回复，保荐机构为国联民生证券承销保荐有限公司 公司2025年11月已在新三板挂牌，证券代码874786。 01 实控人郑宣成父子合",
       "link": "https://36kr.com/p/4116192623413000?f=rss",
       "access": "mainland",
@@ -93,7 +93,7 @@
     {
       "category": "商业",
       "source": "36氪·科技文章",
-      "title": "浙江温州冲出一家IPO，父子合计持股83%，面临大族激光、华工科技的竞争",
+      "title": "浙江温州冲出一家IPO，父子合计持股83%，面临大族激光、华工科��的竞争",
       "summary": "激光切割被称为金属加工里的“无接触刀具”，从工程机械的厚钢板到汽车车身的薄板件，下料、打孔、切坡口这些工序都离不开它。目前行业内头部公司包括大族激光、华工科技等，另外森峰激光也于2026年11月6日成功登陆了北交所。 近期，一家来自浙江温州的激光切割设备公司冲刺北交所IPO有了新进展。 格隆汇获悉，浙江嘉泰激光科技股份有限公司（简称“嘉泰激光”）于2026年6月22日获北交所受理，7月13日进入问询，9月30日因财务报告到期补充审计中止审核，12月14日披露首轮问询回复，保荐机构为国联民生证券承销保荐有限公司 公司2025年11月已在新三板挂牌，证券代码874786。 01 实控人郑宣成父子合",
       "link": "https://36kr.com/p/4116192623413000?f=rss",
       "access": "mainland",
@@ -246,6 +246,17 @@
     },
     {
       "category": "美国",
+      "source": "财联社",
+      "title": "20:17:29 财联社12月17日电，ARM美股盘前大涨近10%，消息称英国拟入股英国人工智能公司和项目。 - 财联社",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5VanNWTXRvNjJnSVFsZjVHZ1RnMXhUV05oVFZMekVuOEY1ZlVzbjJvUkhja3ZkMlFDVHVHZW1LcTB0VWpuSmZoUA?oc=5",
+      "access": "proxy",
+      "timestamp": 1797509849.0,
+      "official": false,
+      "time": "12-17 20:17"
+    },
+    {
+      "category": "美国",
       "source": "新浪网",
       "title": "英伟达放宽亚马逊Meta芯片付款条款 - 新浪网",
       "summary": "",
@@ -362,6 +373,17 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mclM0dVVteXBOazFjZDBoMjMwOFV3YkU3c0dEQ0RzQTV2UnNhVTlDX0sySUVaU294cHU3SmFpTWlUOTlEeDMtcU95S25nNGo1bk5qSUpFUkJuZw?oc=5",
       "access": "proxy",
       "timestamp": 1797505816.0,
+      "official": false,
+      "time": "12-17 19:10"
+    },
+    {
+      "category": "全球",
+      "source": "汇通财经",
+      "title": "能源冲击未散，欧洲央行预测修订将如何影响欧元 - 汇通财经",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10dlhjRXE0dGpOT3lMUFlBSjRQUFNCMmZlSWo4VjJvOTJ3UHg5Y0VKa0x5U0phNUlLTWNSSEkwRWxyV3dyc1hlMS0tVmNwUVVqaWhLSi0ta09RWEU?oc=5",
+      "access": "proxy",
+      "timestamp": 1797505800.0,
       "official": false,
       "time": "12-17 19:10"
     },
@@ -509,17 +531,6 @@
       "time": "12-17 17:41"
     },
     {
-      "category": "美国",
-      "source": "东方财富",
-      "title": "“大空头”伯里买入英伟达看涨期权 - 东方财富",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zRFRqVVhmX3BJb2Ryc1dyYXptdjRabWJ5TnZxWjJhRU1RTVpGSUVUVHlVNHM0Y3N3SDJzdi03eHRTTXRtRGludVljcjBCd2VYMzE0dmRoYjJWOFlPamJ0NFNkYw?oc=5",
-      "access": "proxy",
-      "timestamp": 1797500345.0,
-      "official": false,
-      "time": "12-17 17:39"
-    },
-    {
       "category": "中国",
       "source": "东方财富",
       "title": "中银证券：发行20亿元短期公司债券获证监会同意注册批复 - 东方财富",
@@ -650,17 +661,6 @@
       "timestamp": 1797483245.0,
       "official": false,
       "time": "12-17 12:54"
-    },
-    {
-      "category": "全球",
-      "source": "华声在线",
-      "title": "大张家界领衔 湖南文旅借旅交会开拓全球市场 - 华声在线",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzTHlDSy1ibjZxaEljc2thSF9FSGFuSlIwY3lKbHNZMzNYMGVUMWQyRjNxSHhmNHV4d0NZVS1UVW5VZGtEMGRibmF6NzkzMy1LR0pYZkhBVFJUc0d0TzBV?oc=5",
-      "access": "proxy",
-      "timestamp": 1797473208.0,
-      "official": false,
-      "time": "12-17 10:06"
     }
   ],
   "source_count": 12
