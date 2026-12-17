@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17 21:11",
-  "updated_epoch": 1797513066,
+  "updated_at": "2026-12-17 21:12",
+  "updated_epoch": 1797513162,
   "items": [
     {
       "category": "商业",
@@ -78,6 +78,17 @@
       "timestamp": 1797509859.0,
       "official": false,
       "time": "12-17 20:17"
+    },
+    {
+      "category": "商业",
+      "source": "36氪·科技文章",
+      "title": "浙江温州冲出一家IPO，父子合计持股83%，面临大族激光、华工科��的竞争",
+      "summary": "激光切割被称为金属加工里的“无接触刀具”，从工程机械的厚钢板到汽车车身的薄板件，下料、打孔、切坡口这些工序都离不开它。目前行业内头部公司包括大族激光、华工科技等，另外森峰激光也于2026年11月6日成功登陆了北交所。 近期，一家来自浙江温州的激光切割设备公司冲刺北交所IPO有了新进展。 格隆汇获悉，浙江嘉泰激光科技股份有限公司（简称“嘉泰激光”）于2026年6月22日获北交所受理，7月13日进入问询，9月30日因财务报告到期补充审计中止审核，12月14日披露首轮问询回复，保荐机构为国联民生证券承销保荐有限公司 公司2025年11月已在新三板挂牌，证券代码874786。 01 实控人郑宣成父子合",
+      "link": "https://36kr.com/p/4116192623413000?f=rss",
+      "access": "mainland",
+      "timestamp": 1797511952.0,
+      "official": false,
+      "time": "12-17 20:52"
     },
     {
       "category": "商业",
@@ -177,17 +188,6 @@
       "timestamp": 1797512392.0,
       "official": false,
       "time": "12-17 20:59"
-    },
-    {
-      "category": "商业",
-      "source": "36氪·商业科技",
-      "title": "热门中概股美股盘前普涨，阿里巴巴涨超1%",
-      "summary": "36氪获悉，热门中概股美股盘前普涨，截至发稿，小鹏集团涨超3%，百度、爱奇艺、富途控股、名创优品涨超2%，阿里巴巴、京东、理想汽车、蔚来涨超1%。",
-      "link": "https://36kr.com/newsflashes/4116319053203721?f=rss",
-      "access": "mainland",
-      "timestamp": 1797512176.0,
-      "official": false,
-      "time": "12-17 20:56"
     },
     {
       "category": "AI",
@@ -309,6 +309,17 @@
       "timestamp": 1797508059.0,
       "official": false,
       "time": "12-17 19:47"
+    },
+    {
+      "category": "全球",
+      "source": "Moomoo",
+      "title": "全球股市指数ETF-Vanguard将于2026年12月18日除权除息，1股派股息1.1642USD - Moomoo",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVngtMXhxRWR4QWtiYlZhNzhUV29ZcnUwbnBlNVBPcVB1OVdTWGxPYzdxMWxnRzdHQkhodFBzYVBFOFFWTFY4VUY2ZWVZNi1HMjBhLWlkRzdZWVQ2Zjg0ck5MRnJvLU5LZzhuMUVxNE4tYXV4bVNJUHZBWWo3VHpQUkpRUmlicnB2X2RqMnNpMVhEVlZKUUhTMnBkaEZnRUpMRFE?oc=5",
+      "access": "proxy",
+      "timestamp": 1797507510.0,
+      "official": false,
+      "time": "12-17 19:38"
     },
     {
       "category": "中国",
@@ -520,6 +531,17 @@
       "time": "12-17 17:30"
     },
     {
+      "category": "中国",
+      "source": "财联社",
+      "title": "【早报】A股多个指数，今起调样；央行、财政部最新定调，事关货币政策、财政政策 - 财联社",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtcnBjTFZTRThtNXFfOGNxQlMyaFJOaUJSRjdMY2FSaGNzY3JiUlJzOTFZWlp0Y0xVQkxielZyQ292bURBdm5UZQ?oc=5",
+      "access": "proxy",
+      "timestamp": 1797498816.0,
+      "official": false,
+      "time": "12-17 17:13"
+    },
+    {
       "category": "全球",
       "source": "英为财情 Investing.com",
       "title": "欧元区债券收益率维稳，市场静待欧洲央行与英国央行相继加息 提供者 Investing.com - 英为财情 Investing.com",
@@ -551,6 +573,17 @@
       "timestamp": 1797494947.0,
       "official": false,
       "time": "12-17 16:09"
+    },
+    {
+      "category": "中国",
+      "source": "ThePaper.cn",
+      "title": "A股三大股指涨跌互现，AI安全、端侧AI板块表现抢眼 - ThePaper.cn",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5faWJtV0dSMVdiaEdOMzYxejBPQl92TG5CWndobGR0OVJYSGE3NDhFME9mU3B5aGx3YWZwOTAwREpZaGRHa2ZEOERvNzA3cDhUZnB2WENHVUc0MUVwZE5xdw?oc=5",
+      "access": "proxy",
+      "timestamp": 1797494519.0,
+      "official": false,
+      "time": "12-17 16:01"
     },
     {
       "category": "全球",
@@ -587,25 +620,25 @@
     },
     {
       "category": "中国",
-      "source": "中国新闻网",
-      "title": "A股收评：超2600只个股飘绿，沪指收跌，创业板指收涨 - 中国新闻网",
+      "source": "第一财经",
+      "title": "连板股追踪丨A股今日共50只个股涨停电科芯片3连板 - 第一财经",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xNXp6TFZOYnZxYmNFUm90T2I3UGlkakFleURmRUlsMWd3b1ZZWkt4SFZEQkNINEdFZ0FPQkxsZEpHcnlZdVVxWjFGRlNMdWpzSmg4T1lFMXVRR0JUS1B3bVRqck1TRW9Y?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IUmJVZGcxTzZoOURiVVlESjJ1ZkFtZkl4ajFtVW9ZMlR4X3ozcThvTkh6blZ5UnN0bGM1cG5iQTNDZkdGVm1fdVdER0JEc2NTblNZ?oc=5",
       "access": "proxy",
-      "timestamp": 1797491959.0,
+      "timestamp": 1797492330.0,
       "official": false,
-      "time": "12-17 15:19"
+      "time": "12-17 15:25"
     },
     {
-      "category": "中国",
-      "source": "证券时报",
-      "title": "股市午报：A股超2600只个股下跌，沪指临近午盘翻绿 - 证券时报",
+      "category": "全球",
+      "source": "CCTV节目官网",
+      "title": "[天下财经]欧洲理事会任命德科斯为欧洲央行下任行长 - CCTV节目官网",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xeFdxUl9tRHpXQ2R2bTh0SVFlZW1FX1RFdzNPOUUwMzBseEpIZ2hrNXV5T1JOTUNPZm10dXNfR1ZTTlZ2R1ZYVmtDdlR0bWZQcjBNTXJMeXZuS0lG?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USFBkY1cwVkp3NC1OaVVRMzVtMTNBVjZ5d2psYUxLOFpFaUxwQlFFdFIwaldEbk5ZYVdPVVBWb2l6QVktMTVwRm9yS1AtR3lPZ0tNX25VNl9ORDBVbUFZRzc0TjBrOWhKakZsRllzc25oT254anc?oc=5",
       "access": "proxy",
-      "timestamp": 1797484260.0,
+      "timestamp": 1797483960.0,
       "official": false,
-      "time": "12-17 13:11"
+      "time": "12-17 13:06"
     },
     {
       "category": "全球",
@@ -628,39 +661,6 @@
       "timestamp": 1797473208.0,
       "official": false,
       "time": "12-17 10:06"
-    },
-    {
-      "category": "中国",
-      "source": "北京市人民政府门户网站",
-      "title": "市委财经委员会召开第十九次会议 尹力主持 殷勇出席 - 北京市人民政府门户网站",
-      "summary": "市委财经委员会召开第十九次会议 尹力主持 殷勇出席 北京市人民政府门户网站",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56bkNZNkZaczV4TmVKSzdvbWNwRlBFVF9rdHFweHMyaWtCRnMwR24yWE41blB1ZnJwRnFzeUNXd2pvenRxNDZ5Nm9QeG1NVGJiYmNsWG5ZRmxsNWdobmpWOFdtZ3h0TUlhNnlEc09TaG5MTW9xcV9sSg?oc=5",
-      "access": "mainland",
-      "timestamp": 1797469860.0,
-      "official": false,
-      "time": "12-17 09:11"
-    },
-    {
-      "category": "全球",
-      "source": "新华网",
-      "title": "欧洲理事会任命德科斯为欧洲央行下任行长 - 新华网",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92bUxENnoyaS16T1pNanJhTDE4a3pmVnRtbHE0QXZCLWEzTmoxWnhFeExHVzJIb242MUl5S3g0cDk2QmhpN09LZV96YVU2WHprX1ZDR2NBRDBLUjRwNGdnaGI1SWNCMENKd1d6N0NGV1NkcGJYSjdCNEJXR3N3Skk?oc=5",
-      "access": "proxy",
-      "timestamp": 1797464990.0,
-      "official": false,
-      "time": "12-17 07:49"
-    },
-    {
-      "category": "全球",
-      "source": "共同网",
-      "title": "日经指数收跌0.28% 受美国升息预期影响 - 共同网",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13am00cDlMTEFPRzlycV9aRWpmSnFKaFpmQjdXbzF3dFNUdFlYRUtrY3UxZkVYNmR2TlJBNWlFTy1nU0IxWTctbEUwUkN0NEZnbTlydEtMZw?oc=5",
-      "access": "proxy",
-      "timestamp": 1797457097.0,
-      "official": false,
-      "time": "12-17 05:38"
     }
   ],
   "source_count": 12
