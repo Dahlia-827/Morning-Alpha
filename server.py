@@ -1,4 +1,5 @@
 import json
+import socket
 import sys
 import threading
 import time
@@ -31,6 +32,16 @@ def refresh_loop():
             time.sleep(news.RETRY)
 
 
+class LocalServer(ThreadingHTTPServer):
+    # Windows permits multiple listeners on a reused port.
+    allow_reuse_address = False
+
+    def server_bind(self):
+        if hasattr(socket, "SO_EXCLUSIVEADDRUSE"):
+            self.socket.setsockopt(socket.SOL_SOCKET, socket.SO_EXCLUSIVEADDRUSE, 1)
+        super().server_bind()
+
+
 class Handler(BaseHTTPRequestHandler):
     def log_message(self, *args):
         if sys.stderr:
@@ -61,7 +72,7 @@ class Handler(BaseHTTPRequestHandler):
 def main():
     show = "--background" not in sys.argv
     try:
-        server = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
+        server = LocalServer(("127.0.0.1", PORT), Handler)
     except OSError:
         opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
         with opener.open(HOME + "health", timeout=3) as response:
