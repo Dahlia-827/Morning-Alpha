@@ -1,105 +1,468 @@
 {
-  "updated_at": "2026-12-19 13:22",
-  "updated_epoch": 1797657734,
+  "updated_at": "2026-12-19 22:16",
+  "updated_epoch": 1797689789,
   "items": [
     {
-      "category": "商业",
-      "source": "36氪·商业科技",
-      "title": "2条上证REITs指数将于12月21日发布",
-      "summary": "12月18日，上交所和中证指数公司公告称，将于12月21日正式发布上证REITs全收益指数和上证REITs价格指数。两条指数以沪市上市公募REITs为样本，为市场提供统一的表征基准与投资标尺，进一步完善REITs市场投资生态。据介绍，上证REITs全收益指数和上证REITs价格指数聚焦沪市REITs，能够反映其整体运行特征，也为差异化产品创新提供基础。（上证报）",
-      "link": "https://36kr.com/newsflashes/4118561371607303?f=rss",
-      "access": "mainland",
-      "timestamp": 1797654852.0,
+      "category": "AI",
+      "source": "大河财立方",
+      "title": "中国联通：2027年将强“算力” 推进重资产轻量化新运营 - 大河财立方",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YcmpTSkZ2cE1ERGZTdk5BQ181c012cnJPTHp2VGV4MW5zOTd3RzR3dVlyTG9ONHRUSjdEUnRrZi1faGdQZHVVRjVKSFB0YjViMlk0?oc=5",
+      "access": "proxy",
+      "timestamp": 1797689174.0,
       "official": false,
-      "time": "12-19 12:34"
+      "time": "12-19 22:06"
     },
     {
       "category": "AI",
-      "source": "观察者网",
-      "title": "借力中国开源模型，法国AI独苗叫板DeepSeek - 观察者网",
+      "source": "北京日报",
+      "title": "王毅发布中方支持世界人工智能合作组织发展务实举措 - 北京日报",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaR1EyTjU1bll1b3lzWHZtTHZLVFpMZ21YbmtKb0pzakF0MEoweXRKbE9VWnZ3bXlfcGhGWnlkQkpMR1VtOG1BWXVwS19hbU4zMzVWUnNEM1Fmb2ZmYzZiNGhpVnJyV0dwS21fYQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaHZFcUFMdzZVS3U1ZzBONXh5UWNLQnhFVTR3MUtqdkNLUVU2S2hYODViRU9UTWVxN2lIRC1hY2x2VFhSeUp0YXJhN0ZpdDNkOUI5Wm9LcGR4ZU55dHl4eVdiZFhpSHdBcGF3QVBSSnlhVklVVVNYdnQzdWZLTFllNA?oc=5",
       "access": "proxy",
-      "timestamp": 1797655320.0,
+      "timestamp": 1797685056.0,
       "official": false,
-      "time": "12-19 12:42"
+      "time": "12-19 20:57"
+    },
+    {
+      "category": "商业",
+      "source": "新浪网",
+      "title": "贺宛男：IPO逆周期调节正在进行中 - 新浪网",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83LXF2NVlrbFprSWRkQnEzbnkyRHdYYmdyaUdqWW94cG9xanR4YVhiZjcwRDlZUFNSOXNGT2oyTHZSWmxxLVI3ajI5VlllaUwtdkg2ejZVWENZekZhSmZIS0RvV0RwSDZyMXdzX3N1ZHc?oc=5",
+      "access": "proxy",
+      "timestamp": 1797683820.0,
+      "official": false,
+      "time": "12-19 20:37"
     },
     {
       "category": "AI",
       "source": "中国新闻网",
-      "title": "青海首个医院智能体“青小毅”发布 - 中国新闻网",
+      "title": "王毅宣布世界人工智能合作组织正式投入实体化运行 - 中国新闻网",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lOXFNR0VLNWRlR2RrUjQ1ZXhTZW1tdW10UTl0Yi13QUdlaGl0SFZXN3pESDdsV2Y0LXVsRWhvODV5YmU3OHN4aGx6ZmZJTkQza0k1ZUVSSC1WVWdEQm5hdDB6MG9MQlFIbzhZWjBDSzFxOTRw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YaDJfRXRpZXNCOVVMQ1IzbkYzV2RMOHR0OUxSZTdZc085MW9VbGZ0OUpkOEprcWkya1p1enE3aUhBcC04ZFRlcm01SGo4bjZEbDRGQUQ3MVFGVS1CazlEYmRENnNrYVp4?oc=5",
       "access": "proxy",
-      "timestamp": 1797655320.0,
+      "timestamp": 1797687183.0,
       "official": false,
-      "time": "12-19 12:42"
+      "time": "12-19 21:33"
+    },
+    {
+      "category": "AI",
+      "source": "四川新闻",
+      "title": "专访中国半导体投资联盟秘书长王艳辉：四川具备发展算力赛道的先天优势 - 四川新闻",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02bDlLXzZSQXk4U2pJQkJ0TkVGTExwenprSEpfdW9xUTVTVHZ3aUdTZVdfa0VVenJESnpvMm5GUGI3eTJ3V0t5RUw1NGZUeVB1MjFMXzlfNUJOZVlia1lXLTlvZw?oc=5",
+      "access": "proxy",
+      "timestamp": 1797686323.0,
+      "official": false,
+      "time": "12-19 21:18"
+    },
+    {
+      "category": "AI",
+      "source": "新京报",
+      "title": "王毅谈人工智能全球治理的中方理念主张和具体行动 - 新京报",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QOENhc2c2RTZIcWI4aVZsZWw0dXhrWlk0Zk1VSkpJVmxqUkdiSDE4emVXV1BubjZZVUFEUzJxdHhVZ0JHcDVpZUdfRzhCSW5peE11WjdMM3dseDNFdU85T2pvSG0?oc=5",
+      "access": "proxy",
+      "timestamp": 1797685620.0,
+      "official": false,
+      "time": "12-19 21:07"
+    },
+    {
+      "category": "AI",
+      "source": "上观新闻",
+      "title": "人工智能，各国一起行 - 上观新闻",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TMUZDbFp0ZkFxbmNQOU5CTVpCb05LcmowWi1JNmZ4Vl8tSTBHcEF2dmVOMmNadFhlczhrUkpsZTctUGIwVWJTc2hCQ0U4TE91ZW5tUmx3RmcyZw?oc=5",
+      "access": "proxy",
+      "timestamp": 1797685500.0,
+      "official": false,
+      "time": "12-19 21:05"
+    },
+    {
+      "category": "美国",
+      "source": "联合早报",
+      "title": "英伟达扩大出口管制范围 要求AI云端商审查“客户的客户” - 联合早报",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LUVhBdU16dU1pcGhWQTdpaDFiX0FzWTliOV90OGFzdDFWU0NwM2JPNjZaWklMbXRYZ1NOa2lyS2MyZHZmZ1hSckttWDFMeXZkUEJjMENZU1F1NXU4OC1qLXJMZ24tbDZlV3hr?oc=5",
+      "access": "proxy",
+      "timestamp": 1797684798.0,
+      "official": false,
+      "time": "12-19 20:53"
+    },
+    {
+      "category": "AI",
+      "source": "对外经济贸易大学新闻网",
+      "title": "吴卫星调研人工智能与数据科学学院 - 对外经济贸易大学新闻网",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RWFpLYkFZVmR2MmR4TmpzdVZrZEhsa3llbmh6dzJ4THZGb3JWR1NPaHpDTVgxaF9PeHJYSzZuLVkxbHlPTFRTRUFINS1oaW1BbVVDczVTYVA?oc=5",
+      "access": "proxy",
+      "timestamp": 1797684059.0,
+      "official": false,
+      "time": "12-19 20:40"
+    },
+    {
+      "category": "AI",
+      "source": "新华网",
+      "title": "新华社消息丨世界人工智能合作组织进入实体化运行新阶段 - 新华网",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Dd3h6dUo1MlNoWlk3UGpUZ1REWXVnakNOVnBWMHBMMFEtbUhxa21NZUhIc0NUQUwxS2FmQ1g4ZlVHZkhsaFJUUXlxcnRhSXZfUjFUS1dzSS1wcnlHWEI4enFDUUFGT0NKOXNSOEVmdnVoblZQUGE4?oc=5",
+      "access": "proxy",
+      "timestamp": 1797683016.0,
+      "official": false,
+      "time": "12-19 20:23"
+    },
+    {
+      "category": "全球",
+      "source": "东方财富",
+      "title": "全球市场：美股三大指数集体收涨 纳指涨近2% Anthropic大涨逾12% - 东方财富",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ub1FoY2dTM2ptYjhCTmYwSzNadjdiYy14bDNsZDJRclozZzlBLU5HQTF0NXlJSVpZQUczQ3c2dUxiUG1jY0ZmZFM5MTZjR3VYRkFwRXd4QTRja3ZHcy1GOA?oc=5",
+      "access": "proxy",
+      "timestamp": 1797682891.0,
+      "official": false,
+      "time": "12-19 20:21"
+    },
+    {
+      "category": "商业",
+      "source": "财联社",
+      "title": "高盛上调2027年AI项目融资预期逾八成至5450亿美元 并提示融资成本走高 - 财联社",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfYTFnbTRrb0JsSWd4T2dXclNyY3pTUGxEMXlLZFE0Y2JSU2hmTENfQ1lBcGF5bExJNng1VVpOX0IwVDNUdEpjRA?oc=5",
+      "access": "proxy",
+      "timestamp": 1797675919.0,
+      "official": false,
+      "time": "12-19 18:25"
+    },
+    {
+      "category": "美国",
+      "source": "TDM",
+      "title": "英伟达董事会同意恢复黄仁勋职务 - TDM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM0U2LWRlUEhDdGdIT2U1RldiQ29mYmFONDlmc2VkcVZ6TVNpNWplSnc5VVE1QXUwNWo3UWUycC1PN0VFRy1xcFdnaUJlWlFhQ1hPTXhkNXM5WmZKQTdDalhJN1hxNkdQX2JNTERDcnl2a1BKVWhKZzZqOHBlWHZFblJ2LUxCNTFWem4tc2lSZjk5bHlaLUJSVDZaS3VUSEVjZ1gyNFY0UQ?oc=5",
+      "access": "proxy",
+      "timestamp": 1797680987.0,
+      "official": false,
+      "time": "12-19 19:49"
+    },
+    {
+      "category": "美国",
+      "source": "联合早报",
+      "title": "父陷危机后一改强硬作风 黄仁勋女儿展开魅力攻势 - 联合早报",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2NEphNUhzcE55ZURERnhyUDRYSE4zcnJsREczdTY1dTBETVh2azQ4R0RsMWMwLVNNRmlnWmxvOGRRc3J3ckFudS00cU9qVnh3QW03a01rbkU5R3lKWUVubFVBRHpEQXduanFZ?oc=5",
+      "access": "proxy",
+      "timestamp": 1797680730.0,
+      "official": false,
+      "time": "12-19 19:45"
+    },
+    {
+      "category": "AI",
+      "source": "新华网",
+      "title": "四川省人工智能标准化技术委员会在成都成立 - 新华网",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GYmhmamw2blBBQjRRYUpOUWxpWmdNdG1icmpDdnhRZk1DRFRmX0RRMUJrWXh4SUJVdzdwZEFLQmZYTndTaXN2QWc2Z0k3c3dVbHhIanFWWGVFZGpTdGIzZURHeEdRbEViR0RLR2Zwb2dUbC1qcGc?oc=5",
+      "access": "proxy",
+      "timestamp": 1797679562.0,
+      "official": false,
+      "time": "12-19 19:26"
+    },
+    {
+      "category": "AI",
+      "source": "中华人民共和国外交部",
+      "title": "为我们共同的事业不懈努力 - 中华人民共和国外交部",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRktXUFlvZjVWTW81LTZLYVJqcy04Qjh1QVI5YTF1MmNxdms2Nnl5TGs5ODhBejB6Nk5LX0wtWFhmMFI5aGNTTlo5REtUZ3NJZm1DTXp4eFVfSUF3SER4UFBFcUloOEItdXBhLXZxZGlqSzFUSDA3eldLV1dFQTZaTG9UaVJWZGx3TGc?oc=5",
+      "access": "proxy",
+      "timestamp": 1797679020.0,
+      "official": false,
+      "time": "12-19 19:17"
+    },
+    {
+      "category": "AI",
+      "source": "中国新闻网",
+      "title": "美在内蒙古｜草原之上 算力奔流 - 中国新闻网",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NNFZOTkREYmtTNlh4MWdmYVJ5X2J1ZG5nSHZwaGFvQzlwV05oU2xYYVU2MXMwUG1ZZDRyR3ZaTk55ZzRQZU1CTWJ0b2g2bnAtMkpCVzVBang0dWx4TlhFMXJxUjRZNUx0?oc=5",
+      "access": "proxy",
+      "timestamp": 1797677853.0,
+      "official": false,
+      "time": "12-19 18:57"
+    },
+    {
+      "category": "商业",
+      "source": "四川新闻",
+      "title": "东西部青年企业家协作发展大会在蓉举办 - 四川新闻",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82b1Vid296YVg5SFJLRVlvX0pPMGV1T29KdXJySXp1WlBESlM0cjB2QWRhVGJMQjc1V0ZiWEdMS1I3N0hIbG9aeTh2dEo5TnI1QUd2VUs5dnBsbWh3U0xNb0lNYw?oc=5",
+      "access": "proxy",
+      "timestamp": 1797677407.0,
+      "official": false,
+      "time": "12-19 18:50"
+    },
+    {
+      "category": "AI",
+      "source": "河北新闻",
+      "title": "瞭望丨河北电力算力产业向新提质_河北频道 - 河北新闻",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oTkhBaGtkVG1SUE1zWDZ5bm5fUjhIUUxEMjIyNGtnQ2MwWVU1RG9JSW5hRFhZZmx2N0t2Q3VVRm5udXhSRnNHOFczTmQxaVhKTTNrblVUaTNCVFFtWVNNcm9HSmtvdw?oc=5",
+      "access": "proxy",
+      "timestamp": 1797676768.0,
+      "official": false,
+      "time": "12-19 18:39"
+    },
+    {
+      "category": "商业",
+      "source": "东方财富",
+      "title": "广东省委金融办：融资环境持续向好的底层逻辑正在显现 - 东方财富",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtZFRpOHE2VkJubFd3a3FqTngzYlBRdlh3SDhKdnRQRG4wdC15LXdaWGsycjdjSmxFWTlrQzdiYXBheURNU0dOZHVMaDhFSFMtRlhQSERLYjdiWm0wNXBYcg?oc=5",
+      "access": "proxy",
+      "timestamp": 1797674387.0,
+      "official": false,
+      "time": "12-19 17:59"
     },
     {
       "category": "商业",
       "source": "36氪·商业科技",
-      "title": "首批主动ETF上市近一月，部分基金持仓结构变动快",
-      "summary": "首批主动ETF上市即将满月，随着每日申购赎回清单（PCF）持续披露，公募基金经理如何在市场风格轮动中调整投资组合，市场有了更加直观的观察窗口。梳理发现，近期，部分主动ETF在持股数量保持不变的情况下，更换了逾三成的持仓股票。与此同时，此前持仓相对稳定的产品也开始集中调仓。从资金布局方向来看，医药生物、机械设备等板块成为部分主动ETF增配的重点，基金经理对银行、电子等重仓行业的配置则更加注重个股选择。（上证报）",
-      "link": "https://36kr.com/newsflashes/4118560546541826?f=rss",
+      "title": "国家级物流大数据平台“物流有数”发布",
+      "summary": "12月19日，在以“数联物流网、智汇产业链”为主题的中国数联第二届科技创新暨生态伙伴大会上，国家级物流大数据平台“物流有数”正式发布。作为物流供应链行业国家数据公共基础设施，平台承担国家物流一张网的数据联接中枢和标准规范接口职能，推动公共数据资源开发利用。平台打通区域、行业和物流枢纽间的信息共享堵点，支持各类经营主体数据互联对接，提供灵活便捷的入口、交互和联接方式，提供基础、通用和垂类公共服务。（央视新闻）",
+      "link": "https://36kr.com/newsflashes/4118921646526466?f=rss",
       "access": "mainland",
-      "timestamp": 1797653662.0,
+      "timestamp": 1797671980.0,
       "official": false,
-      "time": "12-19 12:14"
+      "time": "12-19 17:19"
     },
     {
       "category": "商业",
-      "source": "36氪·商业科技",
-      "title": "中核三门核电3号机组开始首次装料",
-      "summary": "记者从中核集团了解到，12月18日15时10分，中核集团旗下中国核电投资控股的三门核电3号机组首次核燃料装载工作正式开始，三门核电二期工程向建成投产发电的目标迈出关键一步。（央视新闻）",
-      "link": "https://36kr.com/newsflashes/4118667659333634?f=rss",
-      "access": "mainland",
-      "timestamp": 1797657019.0,
+      "source": "财联社",
+      "title": "一单进账5.5亿美元！Anthropic巨额IPO掀起华尔街承销盛宴 - 财联社",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94M25NT0dMUW16ZmxiVm54d0k1dkpEWVBzSHFLWHVVMEoxYVQzNEZ6THNQakdFbG1iZGdvNFA2THg0aERPZnNnNw?oc=5",
+      "access": "proxy",
+      "timestamp": 1797671587.0,
       "official": false,
-      "time": "12-19 13:10"
+      "time": "12-19 17:13"
     },
     {
       "category": "商业",
-      "source": "36氪·商业科技",
-      "title": "韩国将把AI补贴与用户数量挂钩，三家企业角逐市场份额",
-      "summary": "由韩国政府与SK电讯、KT和Kakao牵头的三大财团共同打造的公共人工智能服务“AI for All”，在上线三天内录得累计应用下载量120万次，平均日活跃用户203万。政府计划根据各服务的使用数据和表现，对明年用于“AI for All”图形处理器（GPU）租赁成本的1700亿韩元预算在企业间进行差异化分配。（新浪财经）",
-      "link": "https://36kr.com/newsflashes/4118562511704065?f=rss",
-      "access": "mainland",
-      "timestamp": 1797656117.0,
+      "source": "东方财富",
+      "title": "瑞可达：融资净买入1542.21万元，融资余额5.82亿元 - 东方财富",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05UTRFZ0Zxdk15SlhiU0pqckZDTWxwM2VCWVZ6VTdsUGtkR3QwaDdGYmFCcF91bWZTaVVHMXZqSGQzTW5FLXV5bDRPLTJTS1RNQURmc0hrR1BSdXhiZWNXMWVpNA?oc=5",
+      "access": "proxy",
+      "timestamp": 1797671113.0,
       "official": false,
-      "time": "12-19 12:55"
+      "time": "12-19 17:05"
+    },
+    {
+      "category": "商业",
+      "source": "东方财富",
+      "title": "华光新材：融资净偿还17.66万元，融资余额1.76亿元 - 东方财富",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qWE94UzVHcDZORVY2YnloWGFzWHVESFc3Z0dqNWRQQkpMczVlaThUcmNYYV9GajQtLWxzSzJ4UEdrRUF2NDVyT3IxSUlkV1A4Z2V1dWVfdVpGUEM3V3NxZHBucw?oc=5",
+      "access": "proxy",
+      "timestamp": 1797670822.0,
+      "official": false,
+      "time": "12-19 17:00"
+    },
+    {
+      "category": "商业",
+      "source": "东方财富",
+      "title": "西安银行：融资净买入52.7万元，融资余额1.75亿元 - 东方财富",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDOWNVSWlUd0NLeVdlQUZwdnZPSzRXVnFuRVA3ZGdYS2o1Mk15RzIwV1d1M1JpcHd4SDZoTFdYc1kwQkpnOXNCNEtPclpPRktfSVQzeXJWeFZEZkFEbDctU0kwcw?oc=5",
+      "access": "proxy",
+      "timestamp": 1797670821.0,
+      "official": false,
+      "time": "12-19 17:00"
+    },
+    {
+      "category": "商业",
+      "source": "东方财富",
+      "title": "华虹宏力：融资净偿还1.79亿元，融资余额33.86亿元 - 东方财富",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEajBhYTd2ekVLeU56cHdDb3RCUHprNF9aWlMwd2N1NkpqdEFwWG5WYTZmbThxdzUxRERmUWhHTjdRZHRhSTFBZjVUMVV4ZXFybGVPeWRyZjB2S1dwZFNtTmRCZw?oc=5",
+      "access": "proxy",
+      "timestamp": 1797670820.0,
+      "official": false,
+      "time": "12-19 17:00"
+    },
+    {
+      "category": "商业",
+      "source": "东方财富",
+      "title": "神马电力：融资净买入848.51万元，融资余额8669.8万元 - 东方财富",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wZDFsZEJ4TTJ1RHNMclN0bjk2YlZuNlhiWXgyN3dDYXdzcWRIc0VFa050SEpUSnpmc0QzX3ZBcDRFOUVaY2tQanpzOTE2akxkLV9TMkIzTGIwdEkyUkdxS1VsNA?oc=5",
+      "access": "proxy",
+      "timestamp": 1797670818.0,
+      "official": false,
+      "time": "12-19 17:00"
+    },
+    {
+      "category": "商业",
+      "source": "东方财富",
+      "title": "华北制药：融资净偿还325.11万元，融资余额2.1亿元 - 东方财富",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ya1Uwd2haNHhSRWtsYUJTRmVuMU1jTDdzNTVib1hzOGw5WUZBMDJSWU1ZX0luUmt3d01OYTB2U290R3I1TEVOWHJHTzJ1ZjVQb21heGdCMUhCV0hkY3ZVVEZtYw?oc=5",
+      "access": "proxy",
+      "timestamp": 1797670815.0,
+      "official": false,
+      "time": "12-19 17:00"
+    },
+    {
+      "category": "全球",
+      "source": "中华网",
+      "title": "美银：全球股市广度触发逆向买入信号，但反弹或有限 - 中华网",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16Q25ENkE2ZElyb2VBYnhldmpVdDkta3YyVU1FMGEzN0pKbGlMcm50VHJTTHZoY0lWaFhScEtlcFU3dDdBOV9tX21mQ1Bfc1pycXU2QUNYakdlTnVzTTZzOU84MHZtY3RJYVJYVlRNd1I?oc=5",
+      "access": "proxy",
+      "timestamp": 1797673624.0,
+      "official": false,
+      "time": "12-19 17:47"
+    },
+    {
+      "category": "美国",
+      "source": "RFI",
+      "title": "黄仁勋复职内幕：英伟达曾获特朗普政府官员保证，复职不构成国安风险 - RFI",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPVDBBSEZSXzhiWHE5dUxLZU5yeU9zWURtQ1pqTnN4T2VDVkd4Qkxmb2hKQUtoZVRoSkZOcVZDNG92UHRqWmduaVVtM25sSkRkZFFzQUNpb1o0VF91eVFCQU0zdmtaTDR1T1Q3bzdHZ1c1UkhlWXA5NmJxbG9ZdFZQYWtxMHUyYUZnTDBsSm0yX0xiRHRybE5YUHFBNDhwTkN5TXBUdUVjdDlhR0xHYnhtalgzTkhKQWMxOGxvcVY2X01CdDRfeGZpMmx6QmQ4clpibE9JVUdGbjV2bklLdlZ0ek5namJoZDhMT0s2aENDT2tuRGtnRHR1dDlacFAwbGs0NHhUbUVPVGx1OG1KSUVndDZ4cFBjR2RaYzZrWWQ3UXo4M3BLSVh1b3M2bHNnRi1IZGlSMkhwNlY5YWZOUlB5Z1F0eG1IRWlTdl9uRlp2TjVHeUg3TVBVUkJEaDd0R2JDdVJvejBQOGVyVUpsaHRwUGJ6SkYwdlRvVENRS2I3UExXZ3ZUS3ZwdlNodFZZYXY1OUVaVFIwUlJQWGtBS2Vma1R5MmpHNUREQkIyWHlxbU9fbDh2MXV5cWZWU3JjZDdLM2RvcVFtSDNqNXZzUjJGdmRNdFI?oc=5",
+      "access": "proxy",
+      "timestamp": 1797673154.0,
+      "official": false,
+      "time": "12-19 17:39"
+    },
+    {
+      "category": "美国",
+      "source": "财联社",
+      "title": "【早报】美国政府，或将入股英伟达；美股存储、光通信板块，全线拉升；原油大涨、黄金下行 - 财联社",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE54NFFkNTd6cnZYTWw5N1BrX1dveThkXzU2VDFMeDdkT2UtaFJYdDI1M3JJOXJQNzhSRk5IamlmZkJMVUZtdFhsZw?oc=5",
+      "access": "proxy",
+      "timestamp": 1797672210.0,
+      "official": false,
+      "time": "12-19 17:23"
+    },
+    {
+      "category": "全球",
+      "source": "新华网",
+      "title": "草原的一根细羊绒，何以打开全球市场？ - 新华网",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQal9Ob0VfZDNFRTRBQV92X09abG4zVEhXNEdGSEFUNGFXeEdHUkFWWnZhLTg4RkNyLU84OXJzSXcxTHRrOXVUU0UyUTJobWtwS1QyRkxMRnU1VVhOU2cteEVoRUNHa1d2ZHhoN0lBdmNoN2xhWmRtWE1BX3BpUGpyQmJHZXRYVHFW?oc=5",
+      "access": "proxy",
+      "timestamp": 1797672061.0,
+      "official": false,
+      "time": "12-19 17:21"
+    },
+    {
+      "category": "美国",
+      "source": "21财经",
+      "title": "英伟达、英特尔等暗盘集体拉升，比特币涨破4.7万美元 - 21财经",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdXJnaDBIbXFtYklUR1RJeWlVcE54VG1YaWRLc1B1YkFrN3lZcUp2VENXazN2TVRRT1BYSUJGbzc1ZWlGdWZUQWNJSU85N09xM0tDeHNGbXJQWWMtaDU1WEdpLS1RVlQ4dlhlc3N4MEtVSC0yeVlxams2VjM4cTE2YWxZZmtySWRENHpPdXRB?oc=5",
+      "access": "proxy",
+      "timestamp": 1797670472.0,
+      "official": false,
+      "time": "12-19 16:54"
+    },
+    {
+      "category": "美国",
+      "source": "ThePaper.cn",
+      "title": "英伟达加入竞争，推出首款开放权重决策模型挑战Jev - ThePaper.cn",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OUFNMSThMbWVGV2pWT0FqR3Q4VEs0dFR1NmRDZFBCVVptVVMxRVVESUFyMmNMZURxTXRMOVFtR2RlWHFjRUl1NXpmdVV0SURlNmxFTWNaWjVsVTlpN0pJRA?oc=5",
+      "access": "proxy",
+      "timestamp": 1797669611.0,
+      "official": false,
+      "time": "12-19 16:40"
+    },
+    {
+      "category": "全球",
+      "source": "财联社",
+      "title": "全球市场年底将迎来1400亿美元买盘 再平衡操作预计促美股上涨 - 财联社",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1wR3RvTjFTdGZSRzZyd2xJdFMwMzFIU2gtSThRRW5qQ0lyMmQzV1JxRVozUklIdGJ3a2hrQURSUDRydG5mY0xscg?oc=5",
+      "access": "proxy",
+      "timestamp": 1797669316.0,
+      "official": false,
+      "time": "12-19 16:35"
     },
     {
       "category": "美国",
       "source": "东方财富",
-      "title": "美媒爆料：黄仁勋风波后女儿风格大变，曾经强硬的高管开始罕见展示亲和力，并频繁公开露面 - 东方财富",
+      "title": "英伟达、英特尔、闪迪、SK海力士暗盘集体拉升，比特币涨破4.7万美元 - 东方财富",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XVGRJWG5YRk51NGZ4eVpnODN5QVk0UkpiYVdrb19uQVg2RzdPaUJWVk1DWXk2VDlTRVJxLUQ4bkMzZWxUWVpHSWdfbFhDcDRyT19iV0VwSnQwMWg3eFFFSHJiVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZOVBsVHEyS29ZWk9wWVlrSUI0b3hEeHVOWlh1bFppdEJ4RHRIMTUxeUhVMlhwel85QW0xT2ZIdmtLNzhnOWFuRVZjdjluZXVSVjVXWDRFalNBQ1NSa2psRXlNRQ?oc=5",
       "access": "proxy",
-      "timestamp": 1797655476.0,
+      "timestamp": 1797668884.0,
       "official": false,
-      "time": "12-19 12:44"
+      "time": "12-19 16:28"
     },
     {
-      "category": "AI",
-      "source": "Sohu",
-      "title": "中国大模型“算力大迁徙”，国产芯片能否顺利“接棒”？ - Sohu",
+      "category": "全球",
+      "source": "www.theconnectmoney.com",
+      "title": "[12月第四周全球股市日历] 圣诞行情的变数在通胀……圣诞假期前美国经济数据密集发布 - www.theconnectmoney.com",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOem9DYjhSX01wWFhfZ2picHg4TjkzX295SDh3b1RiRG5XNkZqUFB0Y1VvLS03YlRaTnp0b1p0V243TElIUVYydUFLakJadG1PdmotSmJ4NHFuYU1QdFNOVmU2ZVpvSHoxOUJSbDhKT2RyQmpMd1EzTzROcWUtUm9IWW5YX3M4ZFBu?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nUHg2LVVablhvZWNMSEE0OFZ2YzFlSl83RXo0T0ZaZ1ZYc2x2b1UwSlNobHp2UzFraVVLNVZFdEVzRVY4bWR0blpGbnhJZ3RsV0FmR2NLbDhVLWpsMzZjaA?oc=5",
       "access": "proxy",
-      "timestamp": 1797654997.0,
+      "timestamp": 1797666353.0,
       "official": false,
-      "time": "12-19 12:36"
+      "time": "12-19 15:45"
     },
     {
-      "category": "AI",
-      "source": "第一财经",
-      "title": "陆家嘴金融沙龙：锚定2027：算力•数据•资本 金融科技底座之争 - 第一财经",
+      "category": "美国",
+      "source": "东方财富",
+      "title": "AI交易再度受挫！英伟达，突发公告 - 东方财富",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiUVRMcGdHU2d2UnZ2VHNzNklFVTBoUUgxRHlJRlpaU2RwcVFTMy1jSGVyRUFmWnBVdVBhYlF3Q00yUWt1Mkc4aVQzbUNXdlhub2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Nb3RYd2k3OGx5dXhkblZXRmNRRi1IbU9Da0Y1aDdxSklYVTJZaUVVRl94cm9fY2dmeW9sYjBObUdDdHk3cWRHR1VhVEFJYjVTdVBjTDRMZERQZDhBdjNOTVVFWUczQQ?oc=5",
       "access": "proxy",
-      "timestamp": 1797654409.0,
+      "timestamp": 1797665704.0,
       "official": false,
-      "time": "12-19 12:26"
+      "time": "12-19 15:35"
+    },
+    {
+      "category": "全球",
+      "source": "新唐人電視台",
+      "title": "日本加息至1.5%創31年新高 全球股市年末承壓 - 新唐人電視台",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94eGhTY2ZBOEptYU1sMU1XcUd6RDV5dHp5eE1QM0lWQmJ2bVBXeW9DRzFneURUZUhTQ1UxZWJ6X0ZyeVNJV2d5eWdmQjFWdFloZzZKWlo2dlZwR1dTU2VMddIBZkFVX3lxTE5sY3NkYkRfN1dQaXI4NHZZY1V3a2RpRlB1a0dnbHVjTm9oVjNsVUdnUDlNeTFINE1zRDh0Sm5TaEd2VkFPVzBGOG5FR0lpSzltOVMzbkwxcC0zN09mLXdBZUFKUHE0dw?oc=5",
+      "access": "proxy",
+      "timestamp": 1797661885.0,
+      "official": false,
+      "time": "12-19 14:31"
+    },
+    {
+      "category": "美国",
+      "source": "新浪新闻_手机新浪网",
+      "title": "美媒爆料：黄仁勋风波后女儿风格大变，曾经强硬的高管开始罕见展示亲和力，并频繁公开露面 - 新浪新闻_手机新浪网",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeXpIWlhsOUt3VVl3UzFFQmQwbWhWQWdYTWlMS3VsbHBRaXU5NlI1TjEweXBUWEhRYnJRd3VIOW01Z1JrVTNyRnRyVlVibG9HckFCUzBGejZqNmV2bmJqZU1QRlhxTHN6QU50MWF4UnVYbGhCUlpsVS1pWXNDM05WZkNPZjdmeDN0cmxBLXVnX05CN3FKU3hSM0xwRGhKS045ckFvLVdOZFdCcG5uTmZRVVB1QjF0eEE5cTJWM29JT2dxOG1CMlFYcUZQYS1LSGVleEVSTldhUUNMcU5NSHZ2cEh6aVNfanZN?oc=5",
+      "access": "proxy",
+      "timestamp": 1797660658.0,
+      "official": false,
+      "time": "12-19 14:10"
+    },
+    {
+      "category": "全球",
+      "source": "世界浙商网",
+      "title": "世界浙商网-传化华南基地正式投产，以绿色智造服务华南及全球市场 - 世界浙商网",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUdTZnVk93Q2htcUV1MTZfVEtOSDNOcmR5c0ZWcHZGVHpnTF9zVDZ6cExjbXJBNmhHV3RSNWd3NnlCbk1Wa0oyV2hsNVJBUVR0NVE?oc=5",
+      "access": "proxy",
+      "timestamp": 1797656900.0,
+      "official": false,
+      "time": "12-19 13:08"
+    },
+    {
+      "category": "美国",
+      "source": "金十数据",
+      "title": "黄仁勋应对国会质询，英伟达高管同步向华盛顿“喊话”：AI已成美国经济支柱-市场参考 - 金十数据",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jZEVab18wTnpMdkJHYzhaVENxZm9uY0ZUM2ZWU2hwNjhyNWY5WF9ET0s2U3NFbmxGekJoLVpUeUtfRG9scmxZeVQ4Rk03dms?oc=5",
+      "access": "proxy",
+      "timestamp": 1797656672.0,
+      "official": false,
+      "time": "12-19 13:04"
     },
     {
       "category": "中国",
@@ -124,94 +487,6 @@
       "time": "12-19 12:05"
     },
     {
-      "category": "商业",
-      "source": "36氪·最新快讯",
-      "title": "江淮汽车：经初步评估，召回车辆对公司当期经营业绩不产生重大影响",
-      "summary": "36氪获悉，江淮汽车公告，12月19日，工业和信息化部、中央网信办、市场监管总局发布了《关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报》。江淮汽车已对相关制动踏板总成支架进行了设计改进和试验验证，制定了尊界V800等车型召回方案，将履行召回法定义务。经公司初步评估，召回车辆对公司当期经营业绩不产生重大影响。相关事项对公司部分车型销售产生一定影响，对公司经营业绩的具体影响以公司后续披露的定期报告为准。公司将尽快完成整改，尽量降低相关影响。",
-      "link": "https://36kr.com/newsflashes/4118571478700041?f=rss",
-      "access": "mainland",
-      "timestamp": 1797649653.0,
-      "official": false,
-      "time": "12-19 11:07"
-    },
-    {
-      "category": "商业",
-      "source": "36氪·最新快讯",
-      "title": "消费电子板块16只超跌股业绩有望持续高增长",
-      "summary": "12月以来消费电子板块在表现活跃的同时，交易型资金先行回流。以万得消费电子板块166只概念股为分析对象，从融资资金来看，最新（12月17日）融资余额合计超过2598亿元，较11月末小幅增加约20亿元，终结了此前连续5个月下滑的局面。从机构关注度来看，12月以来（12月1日至18日），10余只概念股获得机构调研，全志科技、漫步者等多只个股获得多家机构调研。从市场表现来看，截至12月18日，万得消费电子指数今年以来下跌7.11%。从个股来看，逆势上涨的有56只，涨幅超过30%的个股有15只，胜蓝股份、共达电声、风华高科、东尼电子今年以来累计涨幅均超过80%。进一步来看，上述消费电子概念股中，今年以",
-      "link": "https://36kr.com/newsflashes/4118557609201668?f=rss",
-      "access": "mainland",
-      "timestamp": 1797651680.0,
-      "official": false,
-      "time": "12-19 11:41"
-    },
-    {
-      "category": "商业",
-      "source": "36氪·最新快讯",
-      "title": "巴西计划在2027年发行新的人民币债券并回购外债",
-      "summary": "根据巴西国库周五发布的2027年借款计划，巴西计划2027年在中国市场新发行债券并回购外债，以加强在国际市场的存在并实现投资者群体多元化。巴西国库的目标是将外债占联邦债务总额的比重逐步提高至7%。（新浪财经）",
-      "link": "https://36kr.com/newsflashes/4118556921680135?f=rss",
-      "access": "mainland",
-      "timestamp": 1797650800.0,
-      "official": false,
-      "time": "12-19 11:26"
-    },
-    {
-      "category": "商业",
-      "source": "东方财富",
-      "title": "华峰铝业：融资净买入224.81万元，融资余额1.94亿元 - 东方财富",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UVWMwN3RPX2haWXdUZlQ0X0tHaXBsLVpzTFZMbW1Jd0t1ajZ6X21mY3pDVHBxTXRfcWZJOHZoSDJWV2FRY29zb2VLQ1ZOWWNaaERKSWlHeURjb2xkSFl0cg?oc=5",
-      "access": "proxy",
-      "timestamp": 1797648656.0,
-      "official": false,
-      "time": "12-19 10:50"
-    },
-    {
-      "category": "商业",
-      "source": "36氪·最新快讯",
-      "title": "多因素驱动电网设备板块景气度提升",
-      "summary": "12月17日，国家发展改革委发布消息称，受超强厄尔尼诺带来的寒潮天气影响，电力负荷持续快速攀升。12月15日至16日，全国用电负荷连创冬季历史新高，最高达到14.64亿千瓦，较上个冬季极值提高3100万千瓦。“寒潮带来的用电尖峰，叠加算力配套、特高压建设、海外市场等需求，电网设备正迎来一轮供需共振窗口，短期保供压力和中长期电网建设需求共同推升板块景气度。”苏商银行特约研究员武泽伟表示。（证券日报）",
-      "link": "https://36kr.com/newsflashes/4118552346791945?f=rss",
-      "access": "mainland",
-      "timestamp": 1797648486.0,
-      "official": false,
-      "time": "12-19 10:48"
-    },
-    {
-      "category": "商业",
-      "source": "36氪·最新快讯",
-      "title": "Anthropic扩大Claude AI研究安全防护，将限制下一代Opus模型参与大模型预训练研究",
-      "summary": "当地时间12月18日，Anthropic表示，正在扩大Claude在AI研究领域的安全保障措施。从下一代Opus模型开始，公司将限制其参与大型语言模型（LLM）的预训练研究。自发布Claude Fable 5.2以来，Anthropic还针对公开模型的训练方式进行了专项调整，旨在放缓新模型在大型语言模型研发方面的能力提升速度。该公司表示，采取这些措施的目的是确保新模型在这一领域的能力不会大幅超越Claude Opus 5.5。针对大型语言模型以外的其他模型（例如金融模型、推荐系统或反欺诈工具）所开展的编程及机器学习相关研究，并不在限制范围内。（界面）",
-      "link": "https://36kr.com/newsflashes/4118531321155588?f=rss",
-      "access": "mainland",
-      "timestamp": 1797647202.0,
-      "official": false,
-      "time": "12-19 10:26"
-    },
-    {
-      "category": "商业",
-      "source": "36氪·商业科技",
-      "title": "iPhone 6s Plus、XS Max列入停产名单，苹果不再提供维修服务",
-      "summary": "苹果更新过时与停产产品清单，iPhone 6s Plus与iPhone XS Max正式划入停产（Obsolete）产品，苹果及授权服务商不再提供官方硬件维修服务，也不再供应原装维修零部件。（新浪财经）",
-      "link": "https://36kr.com/newsflashes/4118559842881538?f=rss",
-      "access": "mainland",
-      "timestamp": 1797652712.0,
-      "official": false,
-      "time": "12-19 11:58"
-    },
-    {
-      "category": "AI",
-      "source": "新浪财经",
-      "title": "构建“7＋4”特色标准体系 - 新浪财经",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Ca3FJemZ4dFUtTWc3WE1wejR5UVVzeFg2VEpCbE9wNjlQLVhjRWZ4YkppMHdoV1NwSmxVcXdIaVhRTk5VY0Z6b2kwdXdRMHU5WFg0bk1RcGk0a3hZTlozem1Za3RoblVULW1XSjJ3bVppNUdxWmJpdg?oc=5",
-      "access": "proxy",
-      "timestamp": 1797652683.0,
-      "official": false,
-      "time": "12-19 11:58"
-    },
-    {
       "category": "中国",
       "source": "中国基金报",
       "title": "扬帆新材控股股东扬帆控股被证监会立案 - 中国基金报",
@@ -234,39 +509,6 @@
       "time": "12-19 11:41"
     },
     {
-      "category": "美国",
-      "source": "21财经",
-      "title": "一图读懂：华尔街十大投行如何看明年美股 - 21财经",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcFJnTkduUmJzcnBESXc1RW9qM2FMTEMxRzFPbHdpWkt2Z2VpaWRPMzdKUDlWRVhWWWJwdmUxQlNnNWtkYmNMMWgyS2RDRnFBMVJHS3RxRFlIQTN2WWp1ZFVlNktzMC1zdlFjOWw4SXUzZWM2ZDV3VEh3eHdrcDVsMTlrcTRrVFR3MEFYTg?oc=5",
-      "access": "proxy",
-      "timestamp": 1797651600.0,
-      "official": false,
-      "time": "12-19 11:40"
-    },
-    {
-      "category": "商业",
-      "source": "36氪·最新快讯",
-      "title": "美官员私下推动AI接管部分空中交通管制工作",
-      "summary": "媒体查阅到多名美国联邦航空局内部人员消息以及一份近期会议一手记录，报道称，该局局长正大力推动人工智能接手部分原本由空中交通管制员承担的工作。联邦航空局局长布莱恩·贝德福德的这项构想尚处于早期阶段，没有明确落地时间表，可能耗时数年。但其目标比该局对外公开描述的人工智能应用设想更进一步。（新浪财经）",
-      "link": "https://36kr.com/newsflashes/4118600563625988?f=rss",
-      "access": "mainland",
-      "timestamp": 1797651428.0,
-      "official": false,
-      "time": "12-19 11:37"
-    },
-    {
-      "category": "美国",
-      "source": "财联社",
-      "title": "以史为鉴：英伟达腰斩后终将再创新高 “大空头”已出手买入看涨期权 - 财联社",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LMlJ0WGZESnFpQ3huUTZtaWRpdWxHWUVBSDZuWmc5WGtJZWdnd1E1OVg4Sk9MbjFuQ0RpNXJOeHVHQ3NKdzlDOQ?oc=5",
-      "access": "proxy",
-      "timestamp": 1797651267.0,
-      "official": false,
-      "time": "12-19 11:34"
-    },
-    {
       "category": "中国",
       "source": "同花顺",
       "title": "证监会座谈会定调稳市 汇金托底与长钱考核各管一段 - 同花顺",
@@ -276,17 +518,6 @@
       "timestamp": 1797650753.0,
       "official": false,
       "time": "12-19 11:25"
-    },
-    {
-      "category": "AI",
-      "source": "凤凰网财经",
-      "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活 - 凤凰网财经",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91RmJmQ1NqbENaS0VVSU9uTFlkUExvd3I1aVdYaS1CYV9tTU9MNWtxWmRBSHlmc1BzN3ZyMENaQlRVRWJpRHBEc1dNLXJmWnMy?oc=5",
-      "access": "proxy",
-      "timestamp": 1797650328.0,
-      "official": false,
-      "time": "12-19 11:18"
     },
     {
       "category": "全球",
@@ -300,94 +531,6 @@
       "time": "12-19 11:09"
     },
     {
-      "category": "AI",
-      "source": "CSDN",
-      "title": "算力与大模型：GPU差距、有效算力与追赶时间深度解析 - CSDN",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DOHNGWTJBZUJmcEFEelVvcm96QTRHd2M5bGhuT2gxbENyRFhWbkRTc01SWGNPblZ2Zm9ubVpEMEFzTTYzVW0tdFBWWmtPazc5dWRFX2NNYUdjYUlhbjBV?oc=5",
-      "access": "proxy",
-      "timestamp": 1797649608.0,
-      "official": false,
-      "time": "12-19 11:06"
-    },
-    {
-      "category": "美国",
-      "source": "华尔街日报中文网",
-      "title": "英伟达平稳的利润率值得更仔细审视 - 华尔街日报中文网",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU3N0TVYxd2xhR3hhM21LUWhGUFJoRzUyVWJaM0cxZ1luVEEwdmVidXdmMlBvWDYxV0x0U0JfMkRaN0tERTRjVUlpekFlR3pMUmx6S2I0ekl5SmZJTU5qRVJIbkU3VXI2dERUZWhOT0h3bkNfckljaU5hUUxzNzBkUFJDUGdYWTg3M1hnZVdweVpCdw?oc=5",
-      "access": "proxy",
-      "timestamp": 1797648060.0,
-      "official": false,
-      "time": "12-19 10:41"
-    },
-    {
-      "category": "AI",
-      "source": "紫牛新闻",
-      "title": "把脉AI四诊仪、智能代步车抢先看！苏州将打造城市级AI展示窗口 - 紫牛新闻",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1OWJKcXNyN01RZkktRk1EWlFGbnBSbzAtTnJoTXR3Nm15R05zZzJDYlJvNldfRzY2MmRSZFJoc01lVWtrTU94aGpJYXN3aXZsN3BYc3lQNUtyX0NwLVpOQ0hLOXd5VHdid29WRmVUMUdkaUdta3RuNQ?oc=5",
-      "access": "proxy",
-      "timestamp": 1797647880.0,
-      "official": false,
-      "time": "12-19 10:38"
-    },
-    {
-      "category": "美国",
-      "source": "投资界",
-      "title": "美光毛利率超过英伟达 - 投资界",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02WGRWMVZMY1RTZmZpLW94T1VweHZKMjczUTkwRlZNZ3A2eE8xcm5Kdko3MVNfWUVuNlEtMm9JZjQwUGZ2U2RETVVkaC1TcUhLWXd6VURn?oc=5",
-      "access": "proxy",
-      "timestamp": 1797646800.0,
-      "official": false,
-      "time": "12-19 10:20"
-    },
-    {
-      "category": "AI",
-      "source": "China Daily",
-      "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向- 中国日报网 - China Daily",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONmktenFIQ3U2R2RER3g2blNST0JpQXVVeFNueVUtUHhsSm1qSHQyUTZ1RmF3azkxSjJLOVVJUjBrNTd6NEtfVUVjNjZ0TUhyS3kxTzRZUWxXS3NSVk04QXUteXM4YzJDdnF5aEtRVzZOajdxOVBUbU5yZ001SksyRg?oc=5",
-      "access": "proxy",
-      "timestamp": 1797646408.0,
-      "official": false,
-      "time": "12-19 10:13"
-    },
-    {
-      "category": "美国",
-      "source": "联合早报",
-      "title": "英伟达董事会：获美政府官员保证黄仁勋无国安风险后才复职 - 联合早报",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wSlF1RkZid0FYVGMxNTlVX0ZBZHlWREJBUGNtdTIxTGhFeHFEclQ2OHRORXIwN3hUVHczQ2lQekNRc21vcjZOaGtFYUxNc1ZkbFdqT2owVXNyeE91c20tUzJYSU9QOHdsRmNV?oc=5",
-      "access": "proxy",
-      "timestamp": 1797646177.0,
-      "official": false,
-      "time": "12-19 10:09"
-    },
-    {
-      "category": "AI",
-      "source": "36Kr",
-      "title": "豆包工作DAU超过1200万，它解了企业Agent极难的一道题 - 36Kr",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fOC1zZWVkX0I3dExOQnJORmFfS3pnWGM1Si1GNk5pbGJnaFRUWTFjZnE1LXIzN3pQRjJUQ0xvVEZsRUhfU00za1A1eFpXdw?oc=5",
-      "access": "proxy",
-      "timestamp": 1797646134.0,
-      "official": false,
-      "time": "12-19 10:08"
-    },
-    {
-      "category": "全球",
-      "source": "新唐人電視台",
-      "title": "日本加息至1.5%創31年新高 全球股市年末承壓 - 新唐人電視台",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94eGhTY2ZBOEptYU1sMU1XcUd6RDV5dHp5eE1QM0lWQmJ2bVBXeW9DRzFneURUZUhTQ1UxZWJ6X0ZyeVNJV2d5eWdmQjFWdFloZzZKWlo2dlZwR1dTU2VMddIBZkFVX3lxTE5sY3NkYkRfN1dQaXI4NHZZY1V3a2RpRlB1a0dnbHVjTm9oVjNsVUdnUDlNeTFINE1zRDh0Sm5TaEd2VkFPVzBGOG5FR0lpSzltOVMzbkwxcC0zN09mLXdBZUFKUHE0dw?oc=5",
-      "access": "proxy",
-      "timestamp": 1797645809.0,
-      "official": false,
-      "time": "12-19 10:03"
-    },
-    {
       "category": "中国",
       "source": "证券之星",
       "title": "一上市公司收购涉嫌财务造假证监会拟开3.9亿元罚单_公司新闻 - 证券之星",
@@ -397,39 +540,6 @@
       "timestamp": 1797642496.0,
       "official": false,
       "time": "12-19 09:08"
-    },
-    {
-      "category": "AI",
-      "source": "河北广播电视台",
-      "title": "河北电力算力产业向新提质 - 河北广播电视台",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tTTc0SnFiUURVNm9jWG5Uby1pRFhpZXB6ZGl2aERCa3pFMmRZVUgySUJMWm5tVDhzYXFzQy1keWJ4YkFJN0sxVTdHc21vZWJVNERTWExPekgwU0hLbDREbzhR?oc=5",
-      "access": "proxy",
-      "timestamp": 1797645247.0,
-      "official": false,
-      "time": "12-19 09:54"
-    },
-    {
-      "category": "美国",
-      "source": "8world",
-      "title": "英伟达：获特朗普政府高层官员保证后 才重新委任黄仁勋为首席执行官 - 8world",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQTlSZDdFWm5lbEtxQUc4d1RTMzJ4NXR6R1VSb2l1bG9mYlQtUHo4cF8xNGZiaWFwMnUwNjdCYl9ZeFV0WjZRaklOYjgxd3d6Q0dYQzRzYk8zVmJHeE1vWWtYek1ockxLOVdwSzZqN2x4MUZSdTRxTXYwWHZ4SS0zZ0FwcGR3NWlPSzJ3?oc=5",
-      "access": "proxy",
-      "timestamp": 1797645162.0,
-      "official": false,
-      "time": "12-19 09:52"
-    },
-    {
-      "category": "AI",
-      "source": "新浪网",
-      "title": "2027年，AI势不可当 - 新浪网",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZUJyY29ROVlXQnNoSE0xYmtGZWZaTkJ3UjhmNnRZM1oyMUtCeGpQd0taR3dkbFBFdmFiYTRBYTFPRU5qajdYNC1aVTVoT21yNk1CR2N1M00tWFVRZ2VNTFpGVWRkMUFnc0x0X29WcmdkUE5CYXdyazBsQ3hVMEg2TVlpbDEtVXRNTDluLVQzaw?oc=5",
-      "access": "proxy",
-      "timestamp": 1797644100.0,
-      "official": false,
-      "time": "12-19 09:35"
     },
     {
       "category": "中国",
@@ -463,50 +573,6 @@
       "timestamp": 1797640200.0,
       "official": false,
       "time": "12-19 08:30"
-    },
-    {
-      "category": "美国",
-      "source": "中国基金报",
-      "title": "美股三大指数强势反弹，“科技七巨头”全线上涨；AI巨头Anthropic大涨12.78%，市值突破2万亿美元 - 中国基金报",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jNUZKTVdrUDd0R04zRDdtX2wwQWlhb0VKaUc1RjVNQ2NrYmlwNEhUY0N1bzVvUmE4WndrYUJJRVJ0QlJXbTd1VGJqaW9wT3J4b0xaODlWczVGZFFMTnl5MXg4ZlRJdnNVZWNwWWhibURIUXNBN0VDU2FR?oc=5",
-      "access": "proxy",
-      "timestamp": 1797639840.0,
-      "official": false,
-      "time": "12-19 08:24"
-    },
-    {
-      "category": "美国",
-      "source": "金十数据",
-      "title": "华尔街开始布局对冲：美联储有可能“加息加过头”！-市场参考 - 金十数据",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nWEtHZGkyRzhuSldibHZHNFJ4NDlWd19HVHlFSDRwN2tKcHVqaVVnbUdWTnoyVFVQRjMzSVVZQ1lsbnNxQll0QnQtVzE5dGc?oc=5",
-      "access": "proxy",
-      "timestamp": 1797639556.0,
-      "official": false,
-      "time": "12-19 08:19"
-    },
-    {
-      "category": "美国",
-      "source": "财联社",
-      "title": "点阵图暗示美联储明年或再加息两次，沃什怎么看？（附记者会实录） - 财联社",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52Q2txakZQWUJsWEZzQzFvdU9rSkRGTGpuR3pwbEVMNi1idlV4NHhiWnB4T2dkSXZad0J5S0tfekVBSWs1NVZVeg?oc=5",
-      "access": "proxy",
-      "timestamp": 1797638497.0,
-      "official": false,
-      "time": "12-19 08:01"
-    },
-    {
-      "category": "美国",
-      "source": "凤凰网",
-      "title": "黄仁勋，又有大动作 - 凤凰网",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGcTQ0akFURVYyM2cwcWgxVmlhOVFuNFFTUHYzaElEYWRLQ1pHbG1VNVlIOHcxanVzaG1vSDhOc1puLWoxajlOUjk0TFo?oc=5",
-      "access": "proxy",
-      "timestamp": 1797637832.0,
-      "official": false,
-      "time": "12-19 07:50"
     },
     {
       "category": "中国",
@@ -553,17 +619,6 @@
       "time": "12-19 07:04"
     },
     {
-      "category": "全球",
-      "source": "东方财富",
-      "title": "全球市场：美股三大指数集体收涨 纳指涨近2% Anthropic大涨逾12% - 东方财富",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ub1FoY2dTM2ptYjhCTmYwSzNadjdiYy14bDNsZDJRclozZzlBLU5HQTF0NXlJSVpZQUczQ3c2dUxiUG1jY0ZmZFM5MTZjR3VYRkFwRXd4QTRja3ZHcy1GOA?oc=5",
-      "access": "proxy",
-      "timestamp": 1797631174.0,
-      "official": false,
-      "time": "12-19 05:59"
-    },
-    {
       "category": "中国",
       "source": "第一财经",
       "title": "A股市场弱势整理 后市如何预期？ - 第一财经",
@@ -606,62 +661,7 @@
       "timestamp": 1797620687.0,
       "official": false,
       "time": "12-19 03:04"
-    },
-    {
-      "category": "全球",
-      "source": "财联社",
-      "title": "高盛展望2027全球股市：看好欧洲和中国市场 美联储政策转向为最大推动力 - 财联社",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OYXpoUW9takk0b3RtUVBMd1E0Z3o0cTRpT0hla3UyZVFYaHB5RDBaS29pVTRjUUFPLWt0RHZJdkZBUEowNHhkMA?oc=5",
-      "access": "proxy",
-      "timestamp": 1797612280.0,
-      "official": false,
-      "time": "12-19 00:44"
-    },
-    {
-      "category": "全球",
-      "source": "汇通财经",
-      "title": "卡齐米尔：价格工资年初调整将决定欧洲央行下一步行动_外汇动态报道 - 汇通财经",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpV2xnQjk2ZGR4UFk3YmNVTklYb1NQUld1Vk1KNUxPUFdmZUhIUXZyb1NhNGZZeE1XS3dmUENxbXVRckNNZnhWNFEzNEtRNm9qNXRoT3RoT0oyQQ?oc=5",
-      "access": "proxy",
-      "timestamp": 1797597143.0,
-      "official": false,
-      "time": "12-18 20:32"
-    },
-    {
-      "category": "全球",
-      "source": "汇通财经",
-      "title": "卡齐米尔：价格工资年初调整将决定欧洲央行下一步行动 - 汇通财经",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qYUR0cktxMnpBa1pHc0lIRVIyeDk4aXA0QThJUzN5X3dZREFpSms2bDhSaFhxTTcwbV9QZUVwWXBJRjhzNkZtTWlwdFVkMEdwOG1pMlVEa3ByNmc?oc=5",
-      "access": "proxy",
-      "timestamp": 1797597120.0,
-      "official": false,
-      "time": "12-18 20:32"
-    },
-    {
-      "category": "全球",
-      "source": "英为财情 Investing.com",
-      "title": "瑞银下调全球股票目标，但仍看好后市上涨空间 提供者 Investing.com - 英为财情 Investing.com",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lcmRGQTFtcjUzcG1LWkgyQUF3c2JCc0xpcUZ1Z19wLUFicE91Mjk0UEJSQ1VGTWl3Y0EwZkxQN3JXWWFZckR0WkhPTy1LX052N3VvU2lVSHIzRmxFa1ZIR203VDBMaU9JYW4xMEJWZ2U?oc=5",
-      "access": "proxy",
-      "timestamp": 1797596460.0,
-      "official": false,
-      "time": "12-18 20:21"
-    },
-    {
-      "category": "全球",
-      "source": "为在全球市场发挥影响力 法语国家成立电子游戏协会联盟 - RFI",
-      "title": "法语世界 - 为在全球市场发挥影响力 法语国家成立电子游戏协会联盟 - RFI",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNZnhtaTJaSjloYVFrcm9HLUNocHlJcTZmcEJUTkRQcEpwbEEwUjVGUXRBbzVwVVg4Z0pWX2tqaDZKV2JqXzRCSlEwNWw2ODVlNmt5MlBJNXF6X0loOE1sa2R0LXdfSWhaT1VjQTNVTkRxS2hPUEt4RjhNdTZqdEtJYURsYV9NNHVaXzNwZkNCVmN5cVBPbExBdTY4ZzF6NWt6VzdnaWZDTFZ5WGVRaHZDZzVQZWlBeVlSaDdLeUVhaEpvVUlFX0x4UjYyZHN2TDQwZVpCbG9sUXg4TGJTSk5Lam82WFF4WDhoY3dNbU04R0N4bi1sc3lTOS0wMHRDbkRfb1RWTjVrZDVhUzFNU0wwblRYT1A1eHBObjVTT3BIWFlnTThILXlrMjZHUXB1ZDlqMVNwdC15VzZ5c1pZNWhVLWRlS3BPbElVUzVHNWdyaWRCeG5FR21YNkVhZm9PT0tBVWZVNkFUYjc2SlFFWkFlLWc4dmVGS1BMWXQ1M0FkX0k5S2N3TDYyNWZRMktlMnlFMlN3MGNZcGdXcC1pQW9IWm9ZQXVCeHFHemhqUWpCdXRmVlhqNkRnb21PWkk0U29GVkFsaXBBZ3NGNzBYd2FwTFAzN3F1dw?oc=5",
-      "access": "proxy",
-      "timestamp": 1797594594.0,
-      "official": false,
-      "time": "12-18 19:49"
     }
   ],
-  "source_count": 11
+  "source_count": 9
 }
