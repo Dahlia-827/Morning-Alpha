@@ -1,7 +1,139 @@
 {
-  "updated_at": "2026-12-20 22:37",
-  "updated_epoch": 1797777439,
+  "updated_at": "2026-12-21 04:08",
+  "updated_epoch": 1797797297,
   "items": [
+    {
+      "category": "中国",
+      "source": "新浪网",
+      "title": "A股拐点在哪？外资巨头摩根资管展望2027：低估板块有望重新定价，紧盯三大观察窗口 - 新浪网",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNkw1clAwYnBkMUlEMXBUMFJvWG95MmVlcWFmcVRmaUtycjYzbUEzS0F0cFlqTHlIQVRIc1RKb0V0OVZ4S1NENV9UY3ZhbWF1VEdXa1VwVmVJRTNKQ0RBTnRQa1EwTzR3Y3psdVlhNllRTHNXX3JBZVZTYkFtLUJydHJjUQ?oc=5",
+      "access": "proxy",
+      "timestamp": 1797797100.0,
+      "official": false,
+      "time": "12-21 04:05"
+    },
+    {
+      "category": "AI",
+      "source": "创业邦",
+      "title": "OpenAI们正在用中国开源模型实现它的RSI - 创业邦",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XcmxKa1FQNUxMSzlqamg3NmJvOFk2QVhSYzliRjNCcWRVUGNfZE9wLTNhZDRmc3V3SkJDX2x4ODJoWEhtaU5DNkY2TzdRMy1Z?oc=5",
+      "access": "proxy",
+      "timestamp": 1797794761.0,
+      "official": false,
+      "time": "12-21 03:26"
+    },
+    {
+      "category": "美国",
+      "source": "新浪财经",
+      "title": "全网热议“有个中国人掀了黄仁勋的桌子”，他是位江西籍科技牛人 - 新浪财经",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnByZEhfMjdJSUNLci05eEJZdTVTOVlmWWlWYXZ5N3Q3a0VZNm5zN09zcGI4OGZpOGhOZGEzalJ1NmFhc1U0enNxTDdmOEVON2hnc1hWZjJ0Mmpsb2NlOXJFZ2VCbGlvT1NiWFd4NXFvenltMVNwQkN1a1A1TW1oZzlmS2FmaUpORTExVEl5VW9Ta1R6VTdjODlNSDNzc0w1TUMzOGFjQWJDeUk1dUdCaXh3X1h5eWlsQm5rVzR0eGFJWmplV0xySG9BVFJpZ2VLbFh6ZlNudWo?oc=5",
+      "access": "proxy",
+      "timestamp": 1797796557.0,
+      "official": false,
+      "time": "12-21 03:55"
+    },
+    {
+      "category": "美国",
+      "source": "东方财富",
+      "title": "英伟达据称将与以色列舍巴医疗中心合作开发研究中心 - 东方财富",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlQTN2TTY2aWdETnZITlppUG53aUxxMjEtLUdKbFNEWFhxUDFXWmtxYS1ZN21rQ2doS01kUkRQSkVFQWRZNm0xNmRSckFHbHFrZE5PMU50b3hBbHdqdUhCQnhuQQ?oc=5",
+      "access": "proxy",
+      "timestamp": 1797793547.0,
+      "official": false,
+      "time": "12-21 03:05"
+    },
+    {
+      "category": "AI",
+      "source": "东方财富",
+      "title": "凌雄科技曹维军：让闲置算力“活”起来 - 东方财富",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pbHlkb2JIUmExN25IYnl5cUVGWlZmNTZHWXVCOWhxNHN0S29sc1B6OFoxakxPbWtCY1kzN1VNZVNIYzVDdkJpZGNyU2N1Yk5mbTRyYlFWNVhXaTdsZVVhOVZHRQ?oc=5",
+      "access": "proxy",
+      "timestamp": 1797791147.0,
+      "official": false,
+      "time": "12-21 02:25"
+    },
+    {
+      "category": "全球",
+      "source": "新浪网",
+      "title": "从产线到全球市场 一把充电枪“链”起咸阳新能源产业新生态 - 新浪网",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMVNGUlptOVlBWXNlUUlQYlhLQkVITnZBamJuOXJOWFQyOE9paWw4UGhBX2x0TDBHZnUzd041WXJ2enVETWR4cS1NUEJtbDJ1M2FNV25wX1JLZmw5V29haXRaWlA0QWs3YkFHZjRsY0dtVXVyT0JleUZESk9reEdsaWhObS10YTVSWnhybENR?oc=5",
+      "access": "proxy",
+      "timestamp": 1797790489.0,
+      "official": false,
+      "time": "12-21 02:14"
+    },
+    {
+      "category": "商业",
+      "source": "观点网",
+      "title": "IDC融资换道 中联数据推60.4亿持有型不动产ABS - 观点网",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mSWRlNWhseV9DYVBLQm94bUJFNTNacDR1WlF3aElDeEhkVDdscHNCYWI3YmExNUgyZThGaV9qM3Z6NXFXekFfLUkybHpEVEQ5cGg4dVlGUm5NajZ3VFJKX1VB?oc=5",
+      "access": "proxy",
+      "timestamp": 1797786383.0,
+      "official": false,
+      "time": "12-21 01:06"
+    },
+    {
+      "category": "AI",
+      "source": "东方财富",
+      "title": "小额并购切入算力赛道 华翔股份转型期利润回落 - 东方财富",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UY21haFMyeW9ubi1UMkxETHlNeFZMbm5tWUp6THM3UHJvSmcwem8zSVdxeXo2TnNpZEtPTXdzSDBSUjlPTFI2RGVhM1BUMW5CWnYyMGQ4ckYwVjd6ejVlUw?oc=5",
+      "access": "proxy",
+      "timestamp": 1797783617.0,
+      "official": false,
+      "time": "12-21 00:20"
+    },
+    {
+      "category": "AI",
+      "source": "财联社",
+      "title": "告别跑分竞赛：国产AI产业，比拼走向“Token产出效率”|行业观察 - 财联社",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52VVRNLTY0TnhPenNkTTVtY3YtN3NmVnN1ZkVCRXR0WXIzTTl2aVJRbG1xOElzcFo4d3RXSGRlc1lHNF9heUg3Rw?oc=5",
+      "access": "proxy",
+      "timestamp": 1797789432.0,
+      "official": false,
+      "time": "12-21 01:57"
+    },
+    {
+      "category": "AI",
+      "source": "美国之音",
+      "title": "参议院通过新法案，限制向中国出口先进人工智能芯片 - 美国之音",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0pURHJlQmZpLWpHd0NteG9PY3B3Nk1aMmFCYTVZVDF6bGlvQXdpVFN1LW9PWWd3dGNvWDVDYm9qNGNxZmZ2TzZqZWlPUWNnMlVfWE1OQld2Qjl6OG9IdklUcWtDMnBvVXZHaHlkenF5V0IwTWVmV0c4R0RURmxMbkVabnd2LVhxQ00weTVob3RKMHlBVzkyWlk2bnhfVGtUMmRUbnByMknSAasBQVVfeXFMT1dUODNxRkFKSlJ3emk1U2FDZUJYZVBRZEx1V3NqNlo0ZXZmT2dDMTZfakdITG5CU19McTA4U1h0bVF6NWo4aWp6QUhHWnFhbU1SR2NGdzhGOTFJVWtlU1dBdER6dTU5bGVwdnRLcVktMFRwMXNtTmZGZ3FNTnl0Yk4zYk9OVlUyaWh2Tl9GUkNNdDRGRWlwbGtqOEVzYWZUM2FwUEwxalpMYjNF?oc=5",
+      "access": "proxy",
+      "timestamp": 1797786827.0,
+      "official": false,
+      "time": "12-21 01:13"
+    },
+    {
+      "category": "AI",
+      "source": "搜狐网",
+      "title": "从写字楼到算力腹地：融创服务卡位科技产业链 - 搜狐网",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNFpUOEYwT0EzOFJRVXhyZy16Q3Q2cF9CSThEUUpxdTJ2M1Bscm1rMDRkTEM0QVd4aWdQWVpHd292dThqZTBjME1JZ3ktX0dBeXYtb0tFLUpwTzA5c3ppMldha01CWTdvRkRYaHpRWWZ3THIxQ2diakFERE9Ia3JmTURSS2lvS3o4?oc=5",
+      "access": "proxy",
+      "timestamp": 1797784746.0,
+      "official": false,
+      "time": "12-21 00:39"
+    },
+    {
+      "category": "商业",
+      "source": "凤凰网财经",
+      "title": "中国最大自助餐厅，IPO悬了 - 凤凰网财经",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OajBjVU5OaGdMbzNEV0ljdVBzdl9QZy1ObjZVemRxcUdkanQwNXk5UEg0NnpvdkN1NHJLT1UwV2tfTmVodTBLcGhtUWhOcjZ2?oc=5",
+      "access": "proxy",
+      "timestamp": 1797777146.0,
+      "official": false,
+      "time": "12-20 22:32"
+    },
     {
       "category": "商业",
       "source": "21财经",
@@ -23,6 +155,61 @@
       "timestamp": 1797775209.0,
       "official": false,
       "time": "12-20 22:00"
+    },
+    {
+      "category": "美国",
+      "source": "文学城",
+      "title": "美国恐逼走黄仁勋？美媒示警：重演钱学森教训 - 文学城",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlajZ5QjRVS3pRQ2dzMjZSZVVheXhsZXF3ZE1uVi1WUlljY1lxZVhZZmFSNUJsc3kzNzJlRkpBVDJ2UWdaQ0prXzhCcFJ1eXlUMkFPcVFUSUttam9vTzhYU0hZWXhwSGdz?oc=5",
+      "access": "proxy",
+      "timestamp": 1797782101.0,
+      "official": false,
+      "time": "12-20 23:55"
+    },
+    {
+      "category": "全球",
+      "source": "CoinMarketCap",
+      "title": "拉加德推动数字欧元立法 欧洲央行准备2027年试点 - CoinMarketCap",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUWJwSUVnV2JyZl9jbnRqbjZsdzRNMzBtNzFNak5hRkV2MGx2RDJLRXRfeDk0VGJUcW9EUHJyY1dDUnZ0WmoyaW80T1RTUWRHOXZXTDBpWU9ORkR1TXRpOVExVGdpYUQzSFNHa2lvSzhxYjZkYXIyLWo5MTg1UlVKbWZoOGh0b2NBVXZsYnp3?oc=5",
+      "access": "proxy",
+      "timestamp": 1797778800.0,
+      "official": false,
+      "time": "12-20 23:00"
+    },
+    {
+      "category": "中国",
+      "source": "财联社电报",
+      "title": "中信证券：2027年港股有望较A股更受益于国内消费复苏 - 财联社电报",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5sX0MzbXJZLUJ6M0F6NGNRSEp6emY2LVlQT0xIVndxaUdHWk5kZnJFZDc3REJkclVfY2V3MlpxVEVKZldPSXc?oc=5",
+      "access": "proxy",
+      "timestamp": 1797778702.0,
+      "official": false,
+      "time": "12-20 22:58"
+    },
+    {
+      "category": "AI",
+      "source": "中国经济网",
+      "title": "甘肃庆阳构建算力产业全链生态 - 中国经济网",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56V2FZU3NjXy00NUlDRzIyZG5lYldvYTJKTnJyRXZ5Z2I3Wll0RVdlaW5KSFRGV1dhanUtQ0lPeTVxWlQ1M1c4OS1ucTRHNm9WbU1LWXBnUHpvMVBuUjlJVExxSE4yc09JMnlj?oc=5",
+      "access": "proxy",
+      "timestamp": 1797777510.0,
+      "official": false,
+      "time": "12-20 22:38"
+    },
+    {
+      "category": "中国",
+      "source": "证券之星",
+      "title": "A股“黄酒一哥”换帅！总经理上任未满一年，“接棒者”获授200万股 - 证券之星",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03VFBIX0w0cVJ3emVJR1hCaXNoRWhvZV9sRi13YXpOcUdSNDBKa2wxMUZuWVFoSFZjUmF4N21Ja1I5czBBa2NSOTZ2a0xTT0FiMFZLRXYzZzBQemo1aTRKc3Rn?oc=5",
+      "access": "proxy",
+      "timestamp": 1797777396.0,
+      "official": false,
+      "time": "12-20 22:36"
     },
     {
       "category": "美国",
@@ -69,6 +256,28 @@
       "time": "12-20 21:00"
     },
     {
+      "category": "中国",
+      "source": "证券之星",
+      "title": "沪深IPO12月终止家数创年内新高四季度发行规模走低_公司新闻_财经 - 证券之星",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VeTRiNlJvLUlOaVNTRm9aQUY3cFR4SF95MFc1Tkpkb1BVTmduU0NqXzdHM1pFZjNSdTJQNi1mVi1WTkRwSnNMOWI3RzkxeWpsY21HOU5QMEZTcy1jbzdvUw?oc=5",
+      "access": "proxy",
+      "timestamp": 1797771600.0,
+      "official": false,
+      "time": "12-20 21:00"
+    },
+    {
+      "category": "中国",
+      "source": "证券时报",
+      "title": "12月沪深IPO终止数量创年内新高，发行端同步降温 - 证券时报",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16NHppYkVqcnVXYk5RNDlaUnhpOWZsYXJYMXZtUFU5T2lwSjNoVTVOMmNIbGRCUFRpektaYklZV2lOSm43ZVFLZXNNVlJEN1ZzVnE4eVFObFJTT0tP?oc=5",
+      "access": "proxy",
+      "timestamp": 1797770940.0,
+      "official": false,
+      "time": "12-20 20:49"
+    },
+    {
       "category": "商业",
       "source": "东方财富",
       "title": "擎科生物科创板IPO更新披露招股书 - 东方财富",
@@ -80,6 +289,17 @@
       "time": "12-20 20:42"
     },
     {
+      "category": "美国",
+      "source": "财联社",
+      "title": "调查：逾八成经济学家预计美联储本周加息 明年3月底前有望再出手！ - 财联社",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PRXFTMjJMVXpldlgzeFVJNXdiMVlrdGJENjdxXzhwQm1HdHFVd2poeEIyekN5a1NpQy1Xb0dFZnRDRjc3MWRrQQ?oc=5",
+      "access": "proxy",
+      "timestamp": 1797769442.0,
+      "official": false,
+      "time": "12-20 20:24"
+    },
+    {
       "category": "商业",
       "source": "证券之星",
       "title": "芯片抵押融资期限最短缩至三年OpenAI遭贷款机构收紧条件_滚动新闻 - 证券之星",
@@ -89,6 +309,17 @@
       "timestamp": 1797768500.0,
       "official": false,
       "time": "12-20 20:08"
+    },
+    {
+      "category": "美国",
+      "source": "东方财富",
+      "title": "【每日热点】加息终点成谜 美联储利率路径或陷入两难 - 东方财富",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oRDEzbE9JMFhWZnBlZ0NPNGUwaHZGQmxPN1Y0OWFHZEIyMnJ3R0U0U3NSOGtna2o2cXNveFVRcWhDWW0yTXpBdFBYWVlCMUg2eWZfQWVNQmZXWFR5d0FUYg?oc=5",
+      "access": "proxy",
+      "timestamp": 1797774661.0,
+      "official": false,
+      "time": "12-20 21:51"
     },
     {
       "category": "中国",
@@ -179,13 +410,13 @@
       "time": "12-20 21:15"
     },
     {
-      "category": "美国",
-      "source": "新浪财经",
-      "title": "全网热议“有个中国人掀了黄仁勋的桌子”，他是位江西籍科技牛人 - 新浪财经",
+      "category": "全球",
+      "source": "财联社",
+      "title": "欧洲央行接班战提速：两大热门一鸽一鹰 三个关键席位待定 - 财联社",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSlVza1JRN3I0Z09iamM2dTJOM0tjX1lQeURRQXlPR29famZTMlRLdU55VTZqZjZOUG9lVkNuVXRjTDBUaloxd2daWEItQ3hjR2dER1N2NmFZYXFtYlZlTHNTUzFMR29wOThMeVExRk9ucktXUXJQUUFuYXk0QzBQUVRBZ0lMcTJjN1lVUU1tTWFaOVBHUzJXak5uY1c3R1JEQWNxeDVyTzV0ampwNVpuVXNBRnVONXRURUZwajRCeFEtUFAyZHY4Y2pfS0pDY1dnYzF3cC1ScWo?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE54UkpYQXBMYzVjbHRnY1pIWlBqWHg3RWpJU3gta0lIaU9qM3ctS3cyWDRFRmpINnEzb3BkaE9nRGtTb0pXM1BMSw?oc=5",
       "access": "proxy",
-      "timestamp": 1797772210.0,
+      "timestamp": 1797772201.0,
       "official": false,
       "time": "12-20 21:10"
     },
@@ -202,17 +433,6 @@
     },
     {
       "category": "中国",
-      "source": "新浪网",
-      "title": "A股拐点在哪？外资巨头摩根资管展望2027：低估板块有望重新定价，紧盯三大观察窗口 - 新浪网",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcGhENG9tSzYtdkprMFd1MGpMRV9qX2VsOHpqak5Vbk5WLWlpZDVQNFVTQnlPYVlLa1JNQmhqQVhxbDVSWF9YWjVKQi1Bd0ZPMnhvOFdLRE5LMTlVVlB3RlctVUNuaDBCbjMxUWQ1NU92Z0ktRXZaM3g5cmR0MkFlMmR3aw?oc=5",
-      "access": "proxy",
-      "timestamp": 1797771360.0,
-      "official": false,
-      "time": "12-20 20:56"
-    },
-    {
-      "category": "中国",
       "source": "证券之星",
       "title": "300192，周末紧急回应！参股公司被证监会重罚 - 证券之星",
       "summary": "",
@@ -221,6 +441,28 @@
       "timestamp": 1797770976.0,
       "official": false,
       "time": "12-20 20:49"
+    },
+    {
+      "category": "中国",
+      "source": "证券之星",
+      "title": "科德教育，周末紧急回应！参股公司被证监会重罚 - 证券之星",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLbjJCSHREVlMzUGpkYnBhQ29FSV9FQ01VN09qa1Q2SzdrQTVTd0hlTTZxWl91LWlnSFBSaUZwZ2hJTnJaUk04R2EzaDhrUE9jVnRxd1RwLTZzaXBSXzJ4eQ?oc=5",
+      "access": "proxy",
+      "timestamp": 1797770940.0,
+      "official": false,
+      "time": "12-20 20:49"
+    },
+    {
+      "category": "AI",
+      "source": "搜狐网",
+      "title": "加快布局AI for Science！四川省人工智能赋能科技创新促进中心在蓉揭牌 - 搜狐网",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3BvS25mQzhFTmRMVDFSMFo2dF9IUExnelBIVFEyYTFKMHNfeU1ISGJnczdLRDdFLXhkWDg4cHdMZ1I3cFZ3dVhhbkJVZjNDbzk3T1B0Ulc0YzlBT0FGQUcwWHZ0bWpieDZoR0ExQlNHQXZsWFhKNUE1V05wQkEyTklhUGlkTm5G?oc=5",
+      "access": "proxy",
+      "timestamp": 1797770760.0,
+      "official": false,
+      "time": "12-20 20:46"
     },
     {
       "category": "全球",
@@ -246,36 +488,14 @@
     },
     {
       "category": "美国",
-      "source": "财联社",
-      "title": "【早报】美国政府，或将入股英伟达；美股存储、光通信板块，全线拉升；原油大涨、黄金下行 - 财联社",
+      "source": "汽车之家",
+      "title": "黄仁勋走了，车企真正需要担心的恐怕不是芯片断供 - 汽车之家",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE54NFFkNTd6cnZYTWw5N1BrX1dveThkXzU2VDFMeDdkT2UtaFJYdDI1M3JJOXJQNzhSRk5IamlmZkJMVUZtdFhsZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04LU1FeDdUcy00M185MlMwZlM5WE9INzRiYi1Rd1U2NVI0Ym1ua3JUWVZ5eG9zRmRDMEtSY3o2YVlkNU9CZFNCNlpGb21nQzh2OTdBRnhpSEdsLW8?oc=5",
       "access": "proxy",
-      "timestamp": 1797769193.0,
+      "timestamp": 1797769268.0,
       "official": false,
-      "time": "12-20 20:19"
-    },
-    {
-      "category": "美国",
-      "source": "财联社",
-      "title": "黄仁勋复职后首开全员大会向员工致歉 称自己每天都要接受一个半小时的心理治疗 - 财联社",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9UZEswNm4zWGk5a0JjaVlRVDF3bXVfUzljeE1BRFNaOUdEQ1FjREVpaDJpV3k3QmVfUUtlbG1ib21WaTBKdVVuUQ?oc=5",
-      "access": "proxy",
-      "timestamp": 1797769184.0,
-      "official": false,
-      "time": "12-20 20:19"
-    },
-    {
-      "category": "AI",
-      "source": "电子工程专辑EE Times China",
-      "title": "地平线全新L4芯片征程7P：不讲算力、重点讲带宽！ - 电子工程专辑EE Times China",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxVXRnR29pa2p1QVBTQkgtTU8yUVc2RGdzR21rTE9pWGhvWmNnY25sUXh0WkV5aWg1MGw1OWVBdWl2YWFxdGpvREVBWWVOQVFvRjhr?oc=5",
-      "access": "proxy",
-      "timestamp": 1797769140.0,
-      "official": false,
-      "time": "12-20 20:19"
+      "time": "12-20 20:21"
     },
     {
       "category": "中国",
@@ -287,28 +507,6 @@
       "timestamp": 1797768960.0,
       "official": false,
       "time": "12-20 20:16"
-    },
-    {
-      "category": "AI",
-      "source": "中新经纬",
-      "title": "多国嘉宾上海探访AI创新场景 点赞中国开放合作理念 - 中新经纬",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51cUxLOVZYUnNJWnRkVmRGYU9hX3R1Z3MwQ0d5TEZTenEyMjh2TVFyQTZVU1VaTy1ISnp5RC1HZE8tSFRicXdLWGFkV3NiRWdFVlZveUdNd3NpLVVtV1N4ZFh0MlI?oc=5",
-      "access": "proxy",
-      "timestamp": 1797768814.0,
-      "official": false,
-      "time": "12-20 20:13"
-    },
-    {
-      "category": "AI",
-      "source": "上观新闻",
-      "title": "宋海涛谈AI发展与治理：变化与合作丨“新民环球智库”岁末盘点视频② - 上观新闻",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HSzlBck9tdnloNXM4SnJvQ0JuRVhwVkpDanJYNElWY3puWWFIWVl1M01sUU1fQUFWYm81TjVKQUZnX19YNEtqbGhJS1E1d0R5SnlWdmVzalVIdw?oc=5",
-      "access": "proxy",
-      "timestamp": 1797768300.0,
-      "official": false,
-      "time": "12-20 20:05"
     },
     {
       "category": "商业",
@@ -331,17 +529,6 @@
       "timestamp": 1797767462.0,
       "official": false,
       "time": "12-20 19:51"
-    },
-    {
-      "category": "AI",
-      "source": "浙江新闻",
-      "title": "会“用脑”的智能体和会“动手”的机器人 浙江省人民医院发布“双集群”十大创新成果 - 浙江新闻",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xZ1daN1dqR2MwMTFGZ0JSSmVvWFJtZXc3ODI2VkF4dGxIX1l1WTkxbk1iTEhCUzNxQlhmclBoeUh6bmdOUDZGelJmXzIxWk9tRWZUcFN2NW51M2JQMXR4eG9qaWdPUTdRdEMyMzlWRWhMWHM?oc=5",
-      "access": "proxy",
-      "timestamp": 1797767250.0,
-      "official": false,
-      "time": "12-20 19:47"
     },
     {
       "category": "商业",
@@ -377,81 +564,15 @@
       "time": "12-20 18:34"
     },
     {
-      "category": "美国",
-      "source": "财联社",
-      "title": "“鹰风”席卷美联储！美国通胀阴霾挥之不去 又一官员呼吁渐进加息 - 财联社",
+      "category": "全球",
+      "source": "VT Markets",
+      "title": "在通胀风险持续之际，预计欧洲央行将把存款利率维持在2.75%直至2027年 - VT Markets",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKdHVHMUZGN0JtUXRiVW5hOG5KX053SHpyNWxEd1hVWTc3Sjl4YnNrVzZBTGZNUzlMTXQ3bE1vLVJnUWU4elBNcg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUdoRW1KUnpWcUlqOXBYS2U3QU9qOU56YmdLTVg2NFhXNHZ5QUtROXp0WGZOT1RyQm5aNnJqcmRnZmlLUjE1R2J4UXE5cjVLTDNEZ3h4UzVDZHotc3F4dHRnRldsSG9ZMTBsNlZYeUlIOGZ2S3djX3JVUzFGX3VZWGNGNmtDWC04YjhKV3lNSDVWYlFpMjNVYUlCajJDX0U0T1JzUWY1WHd4Q1Z1WXlWalBiTlQ3bm1VRkE?oc=5",
       "access": "proxy",
-      "timestamp": 1797767641.0,
+      "timestamp": 1797766444.0,
       "official": false,
-      "time": "12-20 19:54"
-    },
-    {
-      "category": "中国",
-      "source": "新浪网",
-      "title": "下周，A股要做好准备了！ - 新浪网",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSnRTYUdyRk55X2FNdmxwMGFZTDlublhpWWJHYXI2STZ1T0lfUG5hclJ5bS1qNXBiTXNEdm9aaF9aQV8tRVVEV3BHRjlndk0tZW9ZRklJOGYyYkxUckJGZmNLOEU0X0xoRVF2c3NYV1dBbktzWm53UFpvQjZYSW9CN2t3?oc=5",
-      "access": "proxy",
-      "timestamp": 1797767580.0,
-      "official": false,
-      "time": "12-20 19:53"
-    },
-    {
-      "category": "中国",
-      "source": "新浪新闻_手机新浪网",
-      "title": "A股跨年行情正式开启 - 新浪新闻_手机新浪网",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XUk02YWVZM2MyOWVkdVFWd0Q4TndXa1Fidk5yQ1VKVmRuNlF6QU5ibnJpdnZUQTlYYW0xeUIwd1otNzRpTC1DVXpFRHRWYzdubmh6ZXlZS3NYYVQ4ZGFnX28yTmVoZEFvVF9iaktrc2h2cHg5Z3E4Rw?oc=5",
-      "access": "proxy",
-      "timestamp": 1797767030.0,
-      "official": false,
-      "time": "12-20 19:43"
-    },
-    {
-      "category": "AI",
-      "source": "Shangbao Indonesia",
-      "title": "世界人工智能合作组织正式运行 多国代表在沪考察人工智能应用 - Shangbao Indonesia",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOFhwRFVUXzlXcHhTTjdWT3o4TWQ0M2ZQRzJDVWVKbV9zMEZSQllZdEtGWWxTVkpvSkd0WFh3OVFPd1VuNEdGLUl0LUljZHJ5Tll1NXZvczhHdmN6VDE1WTRGdERaUUM5T0NMM2ZJbVFxNWRUSGRCbEdKVmhuZ1JjMXpBN2FlUQ?oc=5",
-      "access": "proxy",
-      "timestamp": 1797766380.0,
-      "official": false,
-      "time": "12-20 19:33"
-    },
-    {
-      "category": "美国",
-      "source": "36氪",
-      "title": "叫板黄仁勋，全显卡通吃的ANR到底行不行？我们实测了一波 - 36氪",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16RGZmaEpUOFpRSVZjTU5BaDZFeWZNeG5RS3NxemdfN01VMHVBWG1Qc1pBbkRQeS1iMjQydWh6VnJTVGpfZHdGWjN4MHJrZw?oc=5",
-      "access": "proxy",
-      "timestamp": 1797765929.0,
-      "official": false,
-      "time": "12-20 19:25"
-    },
-    {
-      "category": "美国",
-      "source": "金十数据",
-      "title": "黄仁勋高调现身英伟达大会呼吁加速AI！总法律顾问受查，卢特尼克将公开作证-市场参考 - 金十数据",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kcWlrZWRzenR5cmlBTlF6MkdkNEp6X0lld0ZlVFhMMGJPYmlNQjNzY3F4Znh0bFpQOWo5NjUxMGJZUWtmeXpTTmdlSVpQUkk?oc=5",
-      "access": "proxy",
-      "timestamp": 1797765538.0,
-      "official": false,
-      "time": "12-20 19:18"
-    },
-    {
-      "category": "AI",
-      "source": "联合早报",
-      "title": "闫曼：当科技竞争延伸至算力，东南亚如何自处？ - 联合早报",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBidTF0Qk5hdzVCLWMzUU1zUnVNV09BS0lWMW9hX1BEaDQ4WnBBc1hoOEdLcGN4ZnJiX0R3amlzeW1aRXdIUS1Ydm9LNDIwR25jRGxHZTROTk9wZ0lOeVk5d3B5bUlCVWR0LVdfeg?oc=5",
-      "access": "proxy",
-      "timestamp": 1797764400.0,
-      "official": false,
-      "time": "12-20 19:00"
+      "time": "12-20 19:34"
     },
     {
       "category": "全球",
@@ -465,26 +586,15 @@
       "time": "12-20 18:49"
     },
     {
-      "category": "AI",
-      "source": "中国科技网",
-      "title": "三赛联动 “AI造物”安徽人工智能系列赛事收官 - 中国科技网",
+      "category": "商业",
+      "source": "虎嗅网",
+      "title": "灵巧手厂商舞肌科技以保密形式向港交所递交上市文件，95后创始人潘韫哲带队冲击IPO - 虎嗅网",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Qa2pvSmtMaU55X013TkFXc0hLZng0amRKeUFnc2Z0M1k5NGxsX0pYVTE5LVAxbHduX2ZsRmwyMmtsQzh6NEFzSE5USkJPZG9xUG56OTZaY1VaRmpzdEctY1IxV09UMkNsU1pmZ2RzV1g?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RakNXaVFfdDdOLU5sNmFEcVN6QnAxWlJiZGNQM3R2VnhOMmloanlMN084ZWJONUhnZFNZb1YxOU00OTRXcXIxcE9IZWtHQjRJVXRVWg?oc=5",
       "access": "proxy",
-      "timestamp": 1797762995.0,
+      "timestamp": 1797757512.0,
       "official": false,
-      "time": "12-20 18:36"
-    },
-    {
-      "category": "AI",
-      "source": "京报网",
-      "title": "北京首个人工智能安全产业园开园 - 京报网",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lVlV1eGt0TjlPVDlfV1VuUlBDdl9PN3lNX1pGRHNjMzROQXNteWFLeHVhSWRFbnIxbjhrUmRpbGU5ZEF5WnNKZmlIVEFfSDk0VGozYnMwS2c5X1ZNUFpZdXp5X05oZzJ3VDBrUHA1M2RlUQ?oc=5",
-      "access": "proxy",
-      "timestamp": 1797761520.0,
-      "official": false,
-      "time": "12-20 18:12"
+      "time": "12-20 17:05"
     },
     {
       "category": "商业",
@@ -496,17 +606,6 @@
       "timestamp": 1797760081.0,
       "official": false,
       "time": "12-20 17:48"
-    },
-    {
-      "category": "中国",
-      "source": "东方财富",
-      "title": "开源策略：美股大起大落、A股波澜不惊 继续参与春季躁动 - 东方财富",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3akEzX3ROaWRwdTBoN296bkRBOWltLTQ4eXI2SzBhbm9nNngxelIyTGNJUEM4QW1xbUZBc0s1dUdnRW44b2ctMS1YNEFJbUlHUUo1WGROSkVBNHk3YWw1aQ?oc=5",
-      "access": "proxy",
-      "timestamp": 1797759045.0,
-      "official": false,
-      "time": "12-20 17:30"
     },
     {
       "category": "全球",
@@ -531,39 +630,6 @@
       "time": "12-20 17:00"
     },
     {
-      "category": "商业",
-      "source": "36氪·科技文章",
-      "title": "2000亿，李嘉诚苦等十年的IPO要来了",
-      "summary": "李嘉诚等了十余年的IPO，又有了新消息。 近日，据彭博社援引知情人士消息，长江和记实业有限公司（以下简称“长和”）旗 下的屈臣氏集团，正争取在今年年底前提交香港和伦敦两地上市申请。 不过，由于仍需等待监管批准，具体时间可能发生变化。长和上月曾表示，董事会尚未就零售业务独立上市作出决定。 屈臣氏的上市计划，已经酝酿多年。 2014年，李嘉诚旗下和记黄埔以约440亿港元，将屈臣氏集团24.95%的股权出售给淡马锡。值得一提的是，彼时屈臣氏的成交估值是低于预期的，但对于这场于长和而言看似“亏本”的买卖，李嘉诚却笑称，“做生意非单看价钱，partner很重要。” 近乎同期，李嘉诚表示，考虑在两至三年内",
-      "link": "https://36kr.com/p/4119941497704449?f=rss",
-      "access": "mainland",
-      "timestamp": 1797749340.0,
-      "official": false,
-      "time": "12-20 14:49"
-    },
-    {
-      "category": "商业",
-      "source": "36氪·科技文章",
-      "title": "李斌和新ET5T，把情怀做成了绝佳的生意",
-      "summary": "中国人对旅行车的感情，有点像对小众乐队，喜欢的人奉若神明，但圈外人大多无感。 这个品类在互联网上从来不缺赞美，但家用装载能力有限，价格门槛偏高也是现实，所以瓦罐更多只是一个情怀符号，很难成长为走量的大众生意。 12月19日，在武汉NIO Day登场的全新ET5T，展示了另一种思路，整车27.88万起，选择BaaS电池租用的价格，17.08 万起。 第二天群访中，李斌透露，这台车发布当晚的预定量，是蔚来有史以来所有车型中最高的。 参考全新ES8的火爆程度，全新ET5T成为爆款已然是大概率事件。 2026年，价格战都是贴身肉搏，这个2027年的开年大礼包，背后是一套算得相当通透的商业逻辑。他们没有",
-      "link": "https://36kr.com/p/4120153406689541?f=rss",
-      "access": "mainland",
-      "timestamp": 1797752398.0,
-      "official": false,
-      "time": "12-20 15:39"
-    },
-    {
-      "category": "商业",
-      "source": "36氪·商业科技",
-      "title": "中通回应“海外直邮实为青岛发货”：配合调查，暂停涉事网点国际业务",
-      "summary": "针对总台报道的部分线上女装店“境外直邮”实为青岛发货的问题，中通当天成立专项组，全面自查自纠，并全力配合相关部门调查，坚决维护消费者合法权益。 1.停止与涉事商家的全部合作，暂停涉事网点国际业务。 2.相关国际业务责任人停职接受调查。 3.对全部跨境寄递业务开展全量排查，确保业务合法合规。（央视新闻）",
-      "link": "https://36kr.com/newsflashes/4120245296468225?f=rss",
-      "access": "mainland",
-      "timestamp": 1797751815.0,
-      "official": false,
-      "time": "12-20 15:30"
-    },
-    {
       "category": "全球",
       "source": "财联社",
       "title": "G7货币最鹰央行年内或再加息！多位官员为进一步紧缩作铺垫 - 财联社",
@@ -586,17 +652,6 @@
       "time": "12-20 15:16"
     },
     {
-      "category": "中国",
-      "source": "证券之星",
-      "title": "策略周报：如何看待A股跨年行情？_趋势策略_研报 - 证券之星",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HSVdFMUFVLW1RbUFQQlpyc0xrQTlxX0FQRDFYaFlzbW41N0J3aWR1Y0dwbk9rWEdQcjQ1amhpUmVRS3JodDkwdDBZdFNyMWxGXzdRXzBxZk9hamptclNtOGxB?oc=5",
-      "access": "proxy",
-      "timestamp": 1797750000.0,
-      "official": false,
-      "time": "12-20 15:00"
-    },
-    {
       "category": "全球",
       "source": "证券之星",
       "title": "全球经济观察2026年第44期：美国政府停摆危机暂解_趋势策略_研报 - 证券之星",
@@ -606,61 +661,6 @@
       "timestamp": 1797748320.0,
       "official": false,
       "time": "12-20 14:32"
-    },
-    {
-      "category": "中国",
-      "source": "中华网",
-      "title": "7000亿ETF托底 A股为啥还不涨 增量资金缺席影响显著 - 中华网",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lZDhDVzJnN253TlJXdmhweF83LWwtbFUyQlBkbkk1WkU0TFhkaWlxeGFsck9PYU9Id3g3Q1JoVF80UkZabWNIWWR4Q2xXWlBsWENrVWRFLVBnYm8xVmZzaGRYeEdMOTk0OG5BU3NjWTk?oc=5",
-      "access": "proxy",
-      "timestamp": 1797741843.0,
-      "official": false,
-      "time": "12-20 12:44"
-    },
-    {
-      "category": "全球",
-      "source": "CryptoRank",
-      "title": "抄底时机到了？美银：全球股市广度触发逆向买入信号，牛熊指标降至中性水平 - CryptoRank",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83QW5mbkRXa0hMMTQ4UWtIS1hWQl9qU2xFTDdDclJ4QkFFTGthaHBSQjlOTy1ycmRWUmZZU0JYaE43azBRaHJjOGNFWTJlN3pxU3M0Q3pFZ2RTNjFs?oc=5",
-      "access": "proxy",
-      "timestamp": 1797735512.0,
-      "official": false,
-      "time": "12-20 10:58"
-    },
-    {
-      "category": "全球",
-      "source": "新浪财经",
-      "title": "利好来了！全球股市，发出重要信号！巨额买盘，年底将至 - 新浪财经",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQWZpdDRwYWJEUnhIcUtRZ19YZVFpRnNnQzRibnVsaWIweUd3azdBWjJYWjFKZEtkQjVyMThlcExMS1RDdUpRZWctYmpsaWtQNGFHM2VJNk9DQkg1WTBnU3h2cHNrS0t0a1pvV0M3VWc2X1lJRWxINUJfR2ljaXJNdjV1MjF0YXVXbDNTT1Bn?oc=5",
-      "access": "proxy",
-      "timestamp": 1797731028.0,
-      "official": false,
-      "time": "12-20 09:43"
-    },
-    {
-      "category": "全球",
-      "source": "加美财经",
-      "title": "欧元近期下跌，布鲁克斯警告其可能重演日元贬值轨迹 - 加美财经",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95NFdNalg2MHp1Y3lFMGFnUGVfRjZpUFRDbEctV2FVSUlIMVZvVkVrVjdSWUhUZ0RMVmNhV1ZiMXJCNmdBamVWS3Y5d29qaEhRbmsxRGx1c1BWdw?oc=5",
-      "access": "proxy",
-      "timestamp": 1797728867.0,
-      "official": false,
-      "time": "12-20 09:07"
-    },
-    {
-      "category": "全球",
-      "source": "Vietnam.vn",
-      "title": "上周热点话题：G20寻求共识；欧洲央行提高利率。 - Vietnam.vn",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDdNOElQRnRfaVBfU25QajdhQllueUlDOGVPdHpGaTlxYlF4SzRFTndGUWwyczRMd0xBN0F5eVphS29LZ1F3Sk9WaEpWaFk3dTVaRzVTMi16ejFrNWJKcnRONlBBaWRKdGtxYUQ4VGlOUWhMYTNXYktjVHJlUXl0dUtoVFBnVzZXVFFscg?oc=5",
-      "access": "proxy",
-      "timestamp": 1797725522.0,
-      "official": false,
-      "time": "12-20 08:12"
     }
   ],
   "source_count": 12
